@@ -1,0 +1,828 @@
+[INFO] Run started: 2026-12-15 16:20:00
+[INFO] This run's outputs (CSV/PNG/log/manifest) will be saved to: .\runs\run_20261215_162000
+[INFO] Dataset CSV cache (shared across runs): .
+[INFO] Console output is also being written to: .\runs\run_20261215_162000\run.log
+[INFO] Effective config: n_splits=3 n_repeats=15 search_iter=5 inner_folds=5 seed=42 impute=False datasets=['pima']
+
+###########################################################################
+# DATASET: Pima Indians Diabetes
+# Started: 2026-12-15 16:20:00
+###########################################################################
+[OK] Pima Dataset Loaded: 768 rows
+[INFO] Original Class Distribution: 500 Non-Diabetic vs 268 Diabetic
+
+===========================================================================
+[Pima Indians Diabetes] REPEATED 3-FOLD NESTED CROSS-VALIDATION (3 splits x 15 repeats = 45 outer folds)
+[Pima Indians Diabetes] Inner 5-fold CV inside every outer-train set: WGAN-GP config (4 candidates), classifier hyperparameters and threshold, all from pooled out-of-fold predictions
+===========================================================================
+[Fold  1/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.671, 0.676, 0.664, 0.669])
+[Fold  1/45] none     | LightGBM | thr=0.271 | F1=0.660 | AUC=0.808 | PR-AUC=0.645 | Brier=0.189 | FN=28 | pos-rate OOF/test=0.41/0.38
+[Fold  1/45] none     | XGBoost  | thr=0.380 | F1=0.656 | AUC=0.837 | PR-AUC=0.694 | Brier=0.160 | FN=29 | pos-rate OOF/test=0.39/0.38
+[Fold  1/45] none     | RF       | thr=0.276 | F1=0.693 | AUC=0.836 | PR-AUC=0.687 | Brier=0.156 | FN=12 | pos-rate OOF/test=0.53/0.53
+[Fold  1/45] none     | SVM      | thr=0.249 | F1=0.624 | AUC=0.817 | PR-AUC=0.700 | Brier=0.164 | FN=17 | pos-rate OOF/test=0.55/0.56
+[Fold  1/45] none     | LR       | thr=0.293 | F1=0.683 | AUC=0.826 | PR-AUC=0.692 | Brier=0.163 | FN=20 | pos-rate OOF/test=0.46/0.45
+[Fold  1/45] smote    | LightGBM | thr=0.281 | F1=0.698 | AUC=0.830 | PR-AUC=0.685 | Brier=0.175 | FN=16 | pos-rate OOF/test=0.46/0.48
+[Fold  1/45] smote    | XGBoost  | thr=0.366 | F1=0.705 | AUC=0.833 | PR-AUC=0.679 | Brier=0.167 | FN=17 | pos-rate OOF/test=0.45/0.46
+[Fold  1/45] smote    | RF       | thr=0.389 | F1=0.711 | AUC=0.843 | PR-AUC=0.698 | Brier=0.155 | FN=15 | pos-rate OOF/test=0.48/0.47
+[Fold  1/45] smote    | SVM      | thr=0.449 | F1=0.703 | AUC=0.832 | PR-AUC=0.711 | Brier=0.165 | FN=19 | pos-rate OOF/test=0.46/0.44
+[Fold  1/45] smote    | LR       | thr=0.461 | F1=0.683 | AUC=0.825 | PR-AUC=0.685 | Brier=0.173 | FN=22 | pos-rate OOF/test=0.44/0.43
+[Fold  1/45] wgan_gp  | LightGBM | thr=0.272 | F1=0.649 | AUC=0.805 | PR-AUC=0.653 | Brier=0.196 | FN=27 | pos-rate OOF/test=0.42/0.41
+[Fold  1/45] wgan_gp  | XGBoost  | thr=0.180 | F1=0.697 | AUC=0.840 | PR-AUC=0.671 | Brier=0.160 | FN=6 | pos-rate OOF/test=0.55/0.59
+[Fold  1/45] wgan_gp  | RF       | thr=0.328 | F1=0.691 | AUC=0.827 | PR-AUC=0.653 | Brier=0.162 | FN=15 | pos-rate OOF/test=0.48/0.50
+[Fold  1/45] wgan_gp  | SVM      | thr=0.279 | F1=0.676 | AUC=0.829 | PR-AUC=0.694 | Brier=0.164 | FN=16 | pos-rate OOF/test=0.50/0.50
+[Fold  1/45] wgan_gp  | LR       | thr=0.339 | F1=0.664 | AUC=0.816 | PR-AUC=0.674 | Brier=0.177 | FN=16 | pos-rate OOF/test=0.49/0.52
+[Fold  1/45] done in 5.4 min
+[Fold  2/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.7, 0.692, 0.667, 0.69])
+[Fold  2/45] none     | LightGBM | thr=0.352 | F1=0.674 | AUC=0.813 | PR-AUC=0.670 | Brier=0.163 | FN=24 | pos-rate OOF/test=0.44/0.41
+[Fold  2/45] none     | XGBoost  | thr=0.383 | F1=0.617 | AUC=0.801 | PR-AUC=0.670 | Brier=0.174 | FN=35 | pos-rate OOF/test=0.41/0.34
+[Fold  2/45] none     | RF       | thr=0.323 | F1=0.670 | AUC=0.831 | PR-AUC=0.724 | Brier=0.158 | FN=19 | pos-rate OOF/test=0.50/0.47
+[Fold  2/45] none     | SVM      | thr=0.241 | F1=0.675 | AUC=0.836 | PR-AUC=0.700 | Brier=0.158 | FN=12 | pos-rate OOF/test=0.55/0.54
+[Fold  2/45] none     | LR       | thr=0.228 | F1=0.667 | AUC=0.855 | PR-AUC=0.760 | Brier=0.147 | FN=12 | pos-rate OOF/test=0.56/0.55
+[Fold  2/45] smote    | LightGBM | thr=0.222 | F1=0.637 | AUC=0.814 | PR-AUC=0.674 | Brier=0.174 | FN=18 | pos-rate OOF/test=0.54/0.52
+[Fold  2/45] smote    | XGBoost  | thr=0.342 | F1=0.657 | AUC=0.818 | PR-AUC=0.686 | Brier=0.170 | FN=19 | pos-rate OOF/test=0.51/0.48
+[Fold  2/45] smote    | RF       | thr=0.383 | F1=0.673 | AUC=0.830 | PR-AUC=0.710 | Brier=0.161 | FN=17 | pos-rate OOF/test=0.50/0.49
+[Fold  2/45] smote    | SVM      | thr=0.363 | F1=0.660 | AUC=0.818 | PR-AUC=0.658 | Brier=0.168 | FN=18 | pos-rate OOF/test=0.51/0.49
+[Fold  2/45] smote    | LR       | thr=0.482 | F1=0.718 | AUC=0.855 | PR-AUC=0.760 | Brier=0.149 | FN=24 | pos-rate OOF/test=0.42/0.36
+[Fold  2/45] wgan_gp  | LightGBM | thr=0.337 | F1=0.667 | AUC=0.805 | PR-AUC=0.654 | Brier=0.168 | FN=22 | pos-rate OOF/test=0.50/0.44
+[Fold  2/45] wgan_gp  | XGBoost  | thr=0.472 | F1=0.620 | AUC=0.808 | PR-AUC=0.663 | Brier=0.174 | FN=36 | pos-rate OOF/test=0.36/0.32
+[Fold  2/45] wgan_gp  | RF       | thr=0.367 | F1=0.667 | AUC=0.825 | PR-AUC=0.709 | Brier=0.160 | FN=25 | pos-rate OOF/test=0.46/0.40
+[Fold  2/45] wgan_gp  | SVM      | thr=0.221 | F1=0.694 | AUC=0.826 | PR-AUC=0.674 | Brier=0.170 | FN=12 | pos-rate OOF/test=0.54/0.52
+[Fold  2/45] wgan_gp  | LR       | thr=0.265 | F1=0.653 | AUC=0.840 | PR-AUC=0.756 | Brier=0.153 | FN=11 | pos-rate OOF/test=0.61/0.59
+[Fold  2/45] done in 5.4 min
+[Fold  3/45] WGAN-GP config -> lr0.0002_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.644, 0.674, 0.686, 0.667])
+[Fold  3/45] none     | LightGBM | thr=0.326 | F1=0.670 | AUC=0.807 | PR-AUC=0.661 | Brier=0.169 | FN=15 | pos-rate OOF/test=0.47/0.52
+[Fold  3/45] none     | XGBoost  | thr=0.385 | F1=0.664 | AUC=0.809 | PR-AUC=0.678 | Brier=0.173 | FN=18 | pos-rate OOF/test=0.40/0.49
+[Fold  3/45] none     | RF       | thr=0.334 | F1=0.664 | AUC=0.816 | PR-AUC=0.687 | Brier=0.165 | FN=16 | pos-rate OOF/test=0.47/0.51
+[Fold  3/45] none     | SVM      | thr=0.422 | F1=0.653 | AUC=0.804 | PR-AUC=0.695 | Brier=0.171 | FN=25 | pos-rate OOF/test=0.34/0.42
+[Fold  3/45] none     | LR       | thr=0.264 | F1=0.638 | AUC=0.812 | PR-AUC=0.710 | Brier=0.165 | FN=14 | pos-rate OOF/test=0.54/0.57
+[Fold  3/45] smote    | LightGBM | thr=0.242 | F1=0.649 | AUC=0.791 | PR-AUC=0.661 | Brier=0.203 | FN=17 | pos-rate OOF/test=0.48/0.52
+[Fold  3/45] smote    | XGBoost  | thr=0.438 | F1=0.673 | AUC=0.803 | PR-AUC=0.667 | Brier=0.188 | FN=15 | pos-rate OOF/test=0.47/0.51
+[Fold  3/45] smote    | RF       | thr=0.412 | F1=0.673 | AUC=0.806 | PR-AUC=0.686 | Brier=0.179 | FN=15 | pos-rate OOF/test=0.48/0.51
+[Fold  3/45] smote    | SVM      | thr=0.409 | F1=0.647 | AUC=0.806 | PR-AUC=0.697 | Brier=0.188 | FN=12 | pos-rate OOF/test=0.53/0.58
+[Fold  3/45] smote    | LR       | thr=0.404 | F1=0.641 | AUC=0.816 | PR-AUC=0.709 | Brier=0.185 | FN=15 | pos-rate OOF/test=0.52/0.55
+[Fold  3/45] wgan_gp  | LightGBM | thr=0.424 | F1=0.658 | AUC=0.800 | PR-AUC=0.672 | Brier=0.184 | FN=16 | pos-rate OOF/test=0.44/0.52
+[Fold  3/45] wgan_gp  | XGBoost  | thr=0.532 | F1=0.654 | AUC=0.797 | PR-AUC=0.685 | Brier=0.188 | FN=21 | pos-rate OOF/test=0.38/0.46
+[Fold  3/45] wgan_gp  | RF       | thr=0.517 | F1=0.663 | AUC=0.796 | PR-AUC=0.647 | Brier=0.183 | FN=21 | pos-rate OOF/test=0.37/0.45
+[Fold  3/45] wgan_gp  | SVM      | thr=0.328 | F1=0.646 | AUC=0.791 | PR-AUC=0.635 | Brier=0.197 | FN=7 | pos-rate OOF/test=0.56/0.64
+[Fold  3/45] wgan_gp  | LR       | thr=0.313 | F1=0.628 | AUC=0.793 | PR-AUC=0.665 | Brier=0.194 | FN=8 | pos-rate OOF/test=0.59/0.66
+[Fold  3/45] done in 5.5 min
+[Fold  4/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.687, 0.715, 0.691, 0.687])
+[Fold  4/45] none     | LightGBM | thr=0.304 | F1=0.643 | AUC=0.786 | PR-AUC=0.647 | Brier=0.178 | FN=19 | pos-rate OOF/test=0.47/0.51
+[Fold  4/45] none     | XGBoost  | thr=0.270 | F1=0.642 | AUC=0.809 | PR-AUC=0.665 | Brier=0.173 | FN=20 | pos-rate OOF/test=0.46/0.50
+[Fold  4/45] none     | RF       | thr=0.311 | F1=0.636 | AUC=0.803 | PR-AUC=0.671 | Brier=0.170 | FN=22 | pos-rate OOF/test=0.48/0.48
+[Fold  4/45] none     | SVM      | thr=0.328 | F1=0.619 | AUC=0.795 | PR-AUC=0.647 | Brier=0.176 | FN=29 | pos-rate OOF/test=0.41/0.42
+[Fold  4/45] none     | LR       | thr=0.322 | F1=0.644 | AUC=0.816 | PR-AUC=0.704 | Brier=0.166 | FN=25 | pos-rate OOF/test=0.41/0.44
+[Fold  4/45] smote    | LightGBM | thr=0.433 | F1=0.676 | AUC=0.796 | PR-AUC=0.674 | Brier=0.181 | FN=19 | pos-rate OOF/test=0.45/0.47
+[Fold  4/45] smote    | XGBoost  | thr=0.478 | F1=0.651 | AUC=0.793 | PR-AUC=0.635 | Brier=0.185 | FN=22 | pos-rate OOF/test=0.44/0.46
+[Fold  4/45] smote    | RF       | thr=0.451 | F1=0.650 | AUC=0.790 | PR-AUC=0.645 | Brier=0.179 | FN=23 | pos-rate OOF/test=0.42/0.45
+[Fold  4/45] smote    | SVM      | thr=0.434 | F1=0.667 | AUC=0.803 | PR-AUC=0.653 | Brier=0.180 | FN=19 | pos-rate OOF/test=0.48/0.48
+[Fold  4/45] smote    | LR       | thr=0.457 | F1=0.635 | AUC=0.811 | PR-AUC=0.703 | Brier=0.178 | FN=24 | pos-rate OOF/test=0.42/0.46
+[Fold  4/45] wgan_gp  | LightGBM | thr=0.149 | F1=0.640 | AUC=0.782 | PR-AUC=0.616 | Brier=0.212 | FN=19 | pos-rate OOF/test=0.47/0.52
+[Fold  4/45] wgan_gp  | XGBoost  | thr=0.434 | F1=0.611 | AUC=0.792 | PR-AUC=0.633 | Brier=0.188 | FN=31 | pos-rate OOF/test=0.38/0.40
+[Fold  4/45] wgan_gp  | RF       | thr=0.300 | F1=0.661 | AUC=0.800 | PR-AUC=0.649 | Brier=0.173 | FN=18 | pos-rate OOF/test=0.51/0.50
+[Fold  4/45] wgan_gp  | SVM      | thr=0.253 | F1=0.648 | AUC=0.791 | PR-AUC=0.623 | Brier=0.185 | FN=20 | pos-rate OOF/test=0.46/0.49
+[Fold  4/45] wgan_gp  | LR       | thr=0.414 | F1=0.640 | AUC=0.811 | PR-AUC=0.683 | Brier=0.177 | FN=25 | pos-rate OOF/test=0.40/0.44
+[Fold  4/45] done in 5.4 min
+[Fold  5/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.668, 0.635, 0.64, 0.671])
+[Fold  5/45] none     | LightGBM | thr=0.359 | F1=0.667 | AUC=0.830 | PR-AUC=0.682 | Brier=0.167 | FN=29 | pos-rate OOF/test=0.41/0.36
+[Fold  5/45] none     | XGBoost  | thr=0.348 | F1=0.653 | AUC=0.813 | PR-AUC=0.676 | Brier=0.179 | FN=27 | pos-rate OOF/test=0.41/0.39
+[Fold  5/45] none     | RF       | thr=0.339 | F1=0.657 | AUC=0.837 | PR-AUC=0.715 | Brier=0.155 | FN=23 | pos-rate OOF/test=0.47/0.44
+[Fold  5/45] none     | SVM      | thr=0.270 | F1=0.700 | AUC=0.841 | PR-AUC=0.747 | Brier=0.156 | FN=11 | pos-rate OOF/test=0.53/0.52
+[Fold  5/45] none     | LR       | thr=0.320 | F1=0.697 | AUC=0.842 | PR-AUC=0.727 | Brier=0.153 | FN=19 | pos-rate OOF/test=0.46/0.44
+[Fold  5/45] smote    | LightGBM | thr=0.431 | F1=0.693 | AUC=0.818 | PR-AUC=0.664 | Brier=0.167 | FN=18 | pos-rate OOF/test=0.46/0.45
+[Fold  5/45] smote    | XGBoost  | thr=0.425 | F1=0.645 | AUC=0.817 | PR-AUC=0.689 | Brier=0.176 | FN=21 | pos-rate OOF/test=0.50/0.48
+[Fold  5/45] smote    | RF       | thr=0.487 | F1=0.652 | AUC=0.844 | PR-AUC=0.735 | Brier=0.155 | FN=29 | pos-rate OOF/test=0.39/0.37
+[Fold  5/45] smote    | SVM      | thr=0.472 | F1=0.644 | AUC=0.829 | PR-AUC=0.744 | Brier=0.171 | FN=22 | pos-rate OOF/test=0.49/0.46
+[Fold  5/45] smote    | LR       | thr=0.485 | F1=0.695 | AUC=0.842 | PR-AUC=0.728 | Brier=0.158 | FN=23 | pos-rate OOF/test=0.42/0.39
+[Fold  5/45] wgan_gp  | LightGBM | thr=0.370 | F1=0.670 | AUC=0.830 | PR-AUC=0.697 | Brier=0.165 | FN=28 | pos-rate OOF/test=0.43/0.36
+[Fold  5/45] wgan_gp  | XGBoost  | thr=0.393 | F1=0.695 | AUC=0.838 | PR-AUC=0.702 | Brier=0.159 | FN=23 | pos-rate OOF/test=0.41/0.39
+[Fold  5/45] wgan_gp  | RF       | thr=0.456 | F1=0.651 | AUC=0.845 | PR-AUC=0.730 | Brier=0.153 | FN=34 | pos-rate OOF/test=0.35/0.31
+[Fold  5/45] wgan_gp  | SVM      | thr=0.302 | F1=0.677 | AUC=0.841 | PR-AUC=0.741 | Brier=0.156 | FN=21 | pos-rate OOF/test=0.46/0.44
+[Fold  5/45] wgan_gp  | LR       | thr=0.370 | F1=0.686 | AUC=0.836 | PR-AUC=0.726 | Brier=0.160 | FN=19 | pos-rate OOF/test=0.48/0.45
+[Fold  5/45] done in 5.4 min
+[Fold  6/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.652, 0.647, 0.64, 0.643])
+[Fold  6/45] none     | LightGBM | thr=0.282 | F1=0.635 | AUC=0.819 | PR-AUC=0.683 | Brier=0.164 | FN=15 | pos-rate OOF/test=0.51/0.56
+[Fold  6/45] none     | XGBoost  | thr=0.276 | F1=0.655 | AUC=0.825 | PR-AUC=0.688 | Brier=0.162 | FN=11 | pos-rate OOF/test=0.53/0.58
+[Fold  6/45] none     | RF       | thr=0.326 | F1=0.676 | AUC=0.831 | PR-AUC=0.708 | Brier=0.158 | FN=15 | pos-rate OOF/test=0.49/0.51
+[Fold  6/45] none     | SVM      | thr=0.260 | F1=0.672 | AUC=0.834 | PR-AUC=0.704 | Brier=0.158 | FN=11 | pos-rate OOF/test=0.53/0.56
+[Fold  6/45] none     | LR       | thr=0.365 | F1=0.660 | AUC=0.819 | PR-AUC=0.681 | Brier=0.164 | FN=23 | pos-rate OOF/test=0.39/0.43
+[Fold  6/45] smote    | LightGBM | thr=0.303 | F1=0.638 | AUC=0.830 | PR-AUC=0.679 | Brier=0.170 | FN=7 | pos-rate OOF/test=0.56/0.66
+[Fold  6/45] smote    | XGBoost  | thr=0.466 | F1=0.699 | AUC=0.827 | PR-AUC=0.655 | Brier=0.173 | FN=17 | pos-rate OOF/test=0.46/0.46
+[Fold  6/45] smote    | RF       | thr=0.343 | F1=0.656 | AUC=0.825 | PR-AUC=0.657 | Brier=0.171 | FN=9 | pos-rate OOF/test=0.54/0.61
+[Fold  6/45] smote    | SVM      | thr=0.335 | F1=0.653 | AUC=0.815 | PR-AUC=0.678 | Brier=0.186 | FN=7 | pos-rate OOF/test=0.60/0.63
+[Fold  6/45] smote    | LR       | thr=0.502 | F1=0.654 | AUC=0.815 | PR-AUC=0.674 | Brier=0.183 | FN=22 | pos-rate OOF/test=0.39/0.45
+[Fold  6/45] wgan_gp  | LightGBM | thr=0.312 | F1=0.675 | AUC=0.822 | PR-AUC=0.693 | Brier=0.164 | FN=12 | pos-rate OOF/test=0.51/0.54
+[Fold  6/45] wgan_gp  | XGBoost  | thr=0.128 | F1=0.635 | AUC=0.813 | PR-AUC=0.670 | Brier=0.180 | FN=10 | pos-rate OOF/test=0.53/0.62
+[Fold  6/45] wgan_gp  | RF       | thr=0.318 | F1=0.679 | AUC=0.837 | PR-AUC=0.718 | Brier=0.157 | FN=13 | pos-rate OOF/test=0.51/0.53
+[Fold  6/45] wgan_gp  | SVM      | thr=0.302 | F1=0.682 | AUC=0.846 | PR-AUC=0.721 | Brier=0.154 | FN=16 | pos-rate OOF/test=0.44/0.49
+[Fold  6/45] wgan_gp  | LR       | thr=0.405 | F1=0.673 | AUC=0.834 | PR-AUC=0.715 | Brier=0.163 | FN=20 | pos-rate OOF/test=0.42/0.45
+[Fold  6/45] done in 5.2 min
+[Fold  7/45] WGAN-GP config -> lr0.0002_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.63, 0.63, 0.639, 0.617])
+[Fold  7/45] none     | LightGBM | thr=0.275 | F1=0.673 | AUC=0.832 | PR-AUC=0.694 | Brier=0.159 | FN=15 | pos-rate OOF/test=0.51/0.52
+[Fold  7/45] none     | XGBoost  | thr=0.262 | F1=0.681 | AUC=0.823 | PR-AUC=0.697 | Brier=0.164 | FN=11 | pos-rate OOF/test=0.55/0.55
+[Fold  7/45] none     | RF       | thr=0.350 | F1=0.698 | AUC=0.837 | PR-AUC=0.717 | Brier=0.156 | FN=16 | pos-rate OOF/test=0.44/0.48
+[Fold  7/45] none     | SVM      | thr=0.310 | F1=0.670 | AUC=0.836 | PR-AUC=0.732 | Brier=0.155 | FN=17 | pos-rate OOF/test=0.47/0.50
+[Fold  7/45] none     | LR       | thr=0.342 | F1=0.702 | AUC=0.844 | PR-AUC=0.705 | Brier=0.154 | FN=17 | pos-rate OOF/test=0.42/0.46
+[Fold  7/45] smote    | LightGBM | thr=0.472 | F1=0.686 | AUC=0.834 | PR-AUC=0.705 | Brier=0.175 | FN=19 | pos-rate OOF/test=0.46/0.46
+[Fold  7/45] smote    | XGBoost  | thr=0.348 | F1=0.637 | AUC=0.818 | PR-AUC=0.700 | Brier=0.177 | FN=11 | pos-rate OOF/test=0.57/0.62
+[Fold  7/45] smote    | RF       | thr=0.425 | F1=0.682 | AUC=0.844 | PR-AUC=0.716 | Brier=0.163 | FN=15 | pos-rate OOF/test=0.49/0.51
+[Fold  7/45] smote    | SVM      | thr=0.442 | F1=0.672 | AUC=0.836 | PR-AUC=0.745 | Brier=0.180 | FN=11 | pos-rate OOF/test=0.51/0.57
+[Fold  7/45] smote    | LR       | thr=0.483 | F1=0.695 | AUC=0.837 | PR-AUC=0.688 | Brier=0.174 | FN=16 | pos-rate OOF/test=0.43/0.48
+[Fold  7/45] wgan_gp  | LightGBM | thr=0.330 | F1=0.650 | AUC=0.816 | PR-AUC=0.688 | Brier=0.169 | FN=10 | pos-rate OOF/test=0.53/0.61
+[Fold  7/45] wgan_gp  | XGBoost  | thr=0.412 | F1=0.645 | AUC=0.795 | PR-AUC=0.642 | Brier=0.178 | FN=22 | pos-rate OOF/test=0.43/0.47
+[Fold  7/45] wgan_gp  | RF       | thr=0.358 | F1=0.653 | AUC=0.823 | PR-AUC=0.682 | Brier=0.169 | FN=11 | pos-rate OOF/test=0.54/0.59
+[Fold  7/45] wgan_gp  | SVM      | thr=0.571 | F1=0.673 | AUC=0.824 | PR-AUC=0.696 | Brier=0.193 | FN=17 | pos-rate OOF/test=0.38/0.50
+[Fold  7/45] wgan_gp  | LR       | thr=0.389 | F1=0.628 | AUC=0.816 | PR-AUC=0.723 | Brier=0.190 | FN=9 | pos-rate OOF/test=0.49/0.66
+[Fold  7/45] done in 5.3 min
+[Fold  8/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.716, 0.698, 0.683, 0.712])
+[Fold  8/45] none     | LightGBM | thr=0.292 | F1=0.636 | AUC=0.791 | PR-AUC=0.642 | Brier=0.177 | FN=21 | pos-rate OOF/test=0.47/0.49
+[Fold  8/45] none     | XGBoost  | thr=0.335 | F1=0.605 | AUC=0.789 | PR-AUC=0.623 | Brier=0.184 | FN=27 | pos-rate OOF/test=0.43/0.45
+[Fold  8/45] none     | RF       | thr=0.381 | F1=0.640 | AUC=0.805 | PR-AUC=0.658 | Brier=0.170 | FN=26 | pos-rate OOF/test=0.42/0.42
+[Fold  8/45] none     | SVM      | thr=0.356 | F1=0.639 | AUC=0.811 | PR-AUC=0.665 | Brier=0.169 | FN=28 | pos-rate OOF/test=0.42/0.40
+[Fold  8/45] none     | LR       | thr=0.303 | F1=0.653 | AUC=0.811 | PR-AUC=0.674 | Brier=0.168 | FN=23 | pos-rate OOF/test=0.46/0.44
+[Fold  8/45] smote    | LightGBM | thr=0.403 | F1=0.640 | AUC=0.799 | PR-AUC=0.654 | Brier=0.184 | FN=18 | pos-rate OOF/test=0.47/0.52
+[Fold  8/45] smote    | XGBoost  | thr=0.509 | F1=0.644 | AUC=0.801 | PR-AUC=0.663 | Brier=0.182 | FN=24 | pos-rate OOF/test=0.39/0.44
+[Fold  8/45] smote    | RF       | thr=0.480 | F1=0.646 | AUC=0.807 | PR-AUC=0.664 | Brier=0.176 | FN=26 | pos-rate OOF/test=0.41/0.41
+[Fold  8/45] smote    | SVM      | thr=0.467 | F1=0.644 | AUC=0.802 | PR-AUC=0.664 | Brier=0.183 | FN=22 | pos-rate OOF/test=0.49/0.46
+[Fold  8/45] smote    | LR       | thr=0.434 | F1=0.645 | AUC=0.815 | PR-AUC=0.695 | Brier=0.180 | FN=21 | pos-rate OOF/test=0.47/0.48
+[Fold  8/45] wgan_gp  | LightGBM | thr=0.328 | F1=0.638 | AUC=0.804 | PR-AUC=0.662 | Brier=0.170 | FN=21 | pos-rate OOF/test=0.47/0.48
+[Fold  8/45] wgan_gp  | XGBoost  | thr=0.338 | F1=0.631 | AUC=0.802 | PR-AUC=0.648 | Brier=0.180 | FN=25 | pos-rate OOF/test=0.41/0.45
+[Fold  8/45] wgan_gp  | RF       | thr=0.451 | F1=0.615 | AUC=0.805 | PR-AUC=0.652 | Brier=0.169 | FN=34 | pos-rate OOF/test=0.36/0.35
+[Fold  8/45] wgan_gp  | SVM      | thr=0.289 | F1=0.679 | AUC=0.808 | PR-AUC=0.652 | Brier=0.175 | FN=16 | pos-rate OOF/test=0.44/0.49
+[Fold  8/45] wgan_gp  | LR       | thr=0.408 | F1=0.644 | AUC=0.800 | PR-AUC=0.646 | Brier=0.185 | FN=22 | pos-rate OOF/test=0.47/0.46
+[Fold  8/45] done in 5.4 min
+[Fold  9/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.678, 0.669, 0.65, 0.682])
+[Fold  9/45] none     | LightGBM | thr=0.361 | F1=0.649 | AUC=0.817 | PR-AUC=0.673 | Brier=0.166 | FN=26 | pos-rate OOF/test=0.40/0.41
+[Fold  9/45] none     | XGBoost  | thr=0.373 | F1=0.677 | AUC=0.827 | PR-AUC=0.697 | Brier=0.162 | FN=26 | pos-rate OOF/test=0.40/0.38
+[Fold  9/45] none     | RF       | thr=0.378 | F1=0.663 | AUC=0.831 | PR-AUC=0.706 | Brier=0.160 | FN=25 | pos-rate OOF/test=0.42/0.41
+[Fold  9/45] none     | SVM      | thr=0.406 | F1=0.678 | AUC=0.840 | PR-AUC=0.732 | Brier=0.155 | FN=29 | pos-rate OOF/test=0.33/0.34
+[Fold  9/45] none     | LR       | thr=0.270 | F1=0.693 | AUC=0.833 | PR-AUC=0.728 | Brier=0.154 | FN=18 | pos-rate OOF/test=0.50/0.45
+[Fold  9/45] smote    | LightGBM | thr=0.314 | F1=0.648 | AUC=0.809 | PR-AUC=0.668 | Brier=0.170 | FN=19 | pos-rate OOF/test=0.54/0.50
+[Fold  9/45] smote    | XGBoost  | thr=0.522 | F1=0.632 | AUC=0.814 | PR-AUC=0.686 | Brier=0.173 | FN=28 | pos-rate OOF/test=0.42/0.41
+[Fold  9/45] smote    | RF       | thr=0.439 | F1=0.660 | AUC=0.825 | PR-AUC=0.689 | Brier=0.164 | FN=24 | pos-rate OOF/test=0.46/0.42
+[Fold  9/45] smote    | SVM      | thr=0.376 | F1=0.678 | AUC=0.842 | PR-AUC=0.738 | Brier=0.161 | FN=11 | pos-rate OOF/test=0.57/0.55
+[Fold  9/45] smote    | LR       | thr=0.412 | F1=0.700 | AUC=0.834 | PR-AUC=0.732 | Brier=0.159 | FN=18 | pos-rate OOF/test=0.49/0.45
+[Fold  9/45] wgan_gp  | LightGBM | thr=0.116 | F1=0.628 | AUC=0.800 | PR-AUC=0.651 | Brier=0.190 | FN=19 | pos-rate OOF/test=0.52/0.52
+[Fold  9/45] wgan_gp  | XGBoost  | thr=0.406 | F1=0.677 | AUC=0.847 | PR-AUC=0.734 | Brier=0.164 | FN=24 | pos-rate OOF/test=0.44/0.40
+[Fold  9/45] wgan_gp  | RF       | thr=0.385 | F1=0.673 | AUC=0.833 | PR-AUC=0.715 | Brier=0.157 | FN=23 | pos-rate OOF/test=0.42/0.42
+[Fold  9/45] wgan_gp  | SVM      | thr=0.270 | F1=0.695 | AUC=0.848 | PR-AUC=0.706 | Brier=0.152 | FN=16 | pos-rate OOF/test=0.47/0.47
+[Fold  9/45] wgan_gp  | LR       | thr=0.329 | F1=0.682 | AUC=0.831 | PR-AUC=0.723 | Brier=0.157 | FN=17 | pos-rate OOF/test=0.49/0.48
+[Fold  9/45] done in 5.4 min
+[Fold 10/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.659, 0.665, 0.654, 0.671])
+[Fold 10/45] none     | LightGBM | thr=0.195 | F1=0.708 | AUC=0.832 | PR-AUC=0.729 | Brier=0.161 | FN=10 | pos-rate OOF/test=0.54/0.53
+[Fold 10/45] none     | XGBoost  | thr=0.378 | F1=0.681 | AUC=0.839 | PR-AUC=0.736 | Brier=0.163 | FN=25 | pos-rate OOF/test=0.39/0.39
+[Fold 10/45] none     | RF       | thr=0.357 | F1=0.712 | AUC=0.841 | PR-AUC=0.742 | Brier=0.154 | FN=17 | pos-rate OOF/test=0.47/0.45
+[Fold 10/45] none     | SVM      | thr=0.274 | F1=0.697 | AUC=0.846 | PR-AUC=0.763 | Brier=0.152 | FN=13 | pos-rate OOF/test=0.53/0.51
+[Fold 10/45] none     | LR       | thr=0.275 | F1=0.688 | AUC=0.833 | PR-AUC=0.744 | Brier=0.154 | FN=16 | pos-rate OOF/test=0.51/0.49
+[Fold 10/45] smote    | LightGBM | thr=0.214 | F1=0.690 | AUC=0.828 | PR-AUC=0.715 | Brier=0.170 | FN=10 | pos-rate OOF/test=0.55/0.55
+[Fold 10/45] smote    | XGBoost  | thr=0.502 | F1=0.691 | AUC=0.828 | PR-AUC=0.723 | Brier=0.172 | FN=24 | pos-rate OOF/test=0.43/0.39
+[Fold 10/45] smote    | RF       | thr=0.434 | F1=0.687 | AUC=0.837 | PR-AUC=0.704 | Brier=0.158 | FN=21 | pos-rate OOF/test=0.46/0.43
+[Fold 10/45] smote    | SVM      | thr=0.363 | F1=0.687 | AUC=0.820 | PR-AUC=0.710 | Brier=0.171 | FN=12 | pos-rate OOF/test=0.57/0.54
+[Fold 10/45] smote    | LR       | thr=0.343 | F1=0.675 | AUC=0.836 | PR-AUC=0.742 | Brier=0.163 | FN=12 | pos-rate OOF/test=0.56/0.55
+[Fold 10/45] wgan_gp  | LightGBM | thr=0.451 | F1=0.667 | AUC=0.818 | PR-AUC=0.684 | Brier=0.170 | FN=29 | pos-rate OOF/test=0.39/0.36
+[Fold 10/45] wgan_gp  | XGBoost  | thr=0.451 | F1=0.656 | AUC=0.818 | PR-AUC=0.680 | Brier=0.172 | FN=30 | pos-rate OOF/test=0.40/0.36
+[Fold 10/45] wgan_gp  | RF       | thr=0.321 | F1=0.693 | AUC=0.835 | PR-AUC=0.722 | Brier=0.156 | FN=12 | pos-rate OOF/test=0.53/0.53
+[Fold 10/45] wgan_gp  | SVM      | thr=0.282 | F1=0.692 | AUC=0.842 | PR-AUC=0.735 | Brier=0.153 | FN=18 | pos-rate OOF/test=0.49/0.46
+[Fold 10/45] wgan_gp  | LR       | thr=0.302 | F1=0.667 | AUC=0.822 | PR-AUC=0.738 | Brier=0.165 | FN=16 | pos-rate OOF/test=0.55/0.52
+[Fold 10/45] done in 5.4 min
+[Fold 11/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.604, 0.62, 0.611, 0.606])
+[Fold 11/45] none     | LightGBM | thr=0.319 | F1=0.664 | AUC=0.789 | PR-AUC=0.649 | Brier=0.178 | FN=15 | pos-rate OOF/test=0.46/0.52
+[Fold 11/45] none     | XGBoost  | thr=0.328 | F1=0.679 | AUC=0.830 | PR-AUC=0.723 | Brier=0.161 | FN=15 | pos-rate OOF/test=0.45/0.50
+[Fold 11/45] none     | RF       | thr=0.327 | F1=0.655 | AUC=0.832 | PR-AUC=0.711 | Brier=0.158 | FN=17 | pos-rate OOF/test=0.47/0.51
+[Fold 11/45] none     | SVM      | thr=0.283 | F1=0.684 | AUC=0.843 | PR-AUC=0.732 | Brier=0.152 | FN=12 | pos-rate OOF/test=0.50/0.53
+[Fold 11/45] none     | LR       | thr=0.292 | F1=0.667 | AUC=0.849 | PR-AUC=0.779 | Brier=0.148 | FN=15 | pos-rate OOF/test=0.51/0.52
+[Fold 11/45] smote    | LightGBM | thr=0.461 | F1=0.637 | AUC=0.833 | PR-AUC=0.727 | Brier=0.166 | FN=24 | pos-rate OOF/test=0.40/0.45
+[Fold 11/45] smote    | XGBoost  | thr=0.574 | F1=0.681 | AUC=0.832 | PR-AUC=0.730 | Brier=0.171 | FN=27 | pos-rate OOF/test=0.34/0.36
+[Fold 11/45] smote    | RF       | thr=0.379 | F1=0.676 | AUC=0.826 | PR-AUC=0.700 | Brier=0.167 | FN=13 | pos-rate OOF/test=0.49/0.53
+[Fold 11/45] smote    | SVM      | thr=0.386 | F1=0.658 | AUC=0.819 | PR-AUC=0.685 | Brier=0.177 | FN=11 | pos-rate OOF/test=0.48/0.58
+[Fold 11/45] smote    | LR       | thr=0.365 | F1=0.667 | AUC=0.849 | PR-AUC=0.776 | Brier=0.162 | FN=9 | pos-rate OOF/test=0.54/0.59
+[Fold 11/45] wgan_gp  | LightGBM | thr=0.357 | F1=0.681 | AUC=0.843 | PR-AUC=0.693 | Brier=0.168 | FN=8 | pos-rate OOF/test=0.50/0.58
+[Fold 11/45] wgan_gp  | XGBoost  | thr=0.331 | F1=0.664 | AUC=0.825 | PR-AUC=0.663 | Brier=0.167 | FN=10 | pos-rate OOF/test=0.49/0.58
+[Fold 11/45] wgan_gp  | RF       | thr=0.335 | F1=0.684 | AUC=0.825 | PR-AUC=0.675 | Brier=0.163 | FN=12 | pos-rate OOF/test=0.47/0.53
+[Fold 11/45] wgan_gp  | SVM      | thr=0.267 | F1=0.650 | AUC=0.822 | PR-AUC=0.687 | Brier=0.166 | FN=12 | pos-rate OOF/test=0.48/0.58
+[Fold 11/45] wgan_gp  | LR       | thr=0.423 | F1=0.686 | AUC=0.838 | PR-AUC=0.762 | Brier=0.162 | FN=17 | pos-rate OOF/test=0.43/0.47
+[Fold 11/45] done in 5.4 min
+[Fold 12/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.7, 0.716, 0.706, 0.713])
+[Fold 12/45] none     | LightGBM | thr=0.303 | F1=0.697 | AUC=0.820 | PR-AUC=0.659 | Brier=0.168 | FN=19 | pos-rate OOF/test=0.47/0.44
+[Fold 12/45] none     | XGBoost  | thr=0.333 | F1=0.642 | AUC=0.812 | PR-AUC=0.655 | Brier=0.176 | FN=29 | pos-rate OOF/test=0.42/0.38
+[Fold 12/45] none     | RF       | thr=0.409 | F1=0.619 | AUC=0.813 | PR-AUC=0.666 | Brier=0.167 | FN=33 | pos-rate OOF/test=0.37/0.36
+[Fold 12/45] none     | SVM      | thr=0.290 | F1=0.618 | AUC=0.794 | PR-AUC=0.663 | Brier=0.175 | FN=26 | pos-rate OOF/test=0.46/0.45
+[Fold 12/45] none     | LR       | thr=0.356 | F1=0.645 | AUC=0.815 | PR-AUC=0.642 | Brier=0.169 | FN=29 | pos-rate OOF/test=0.41/0.38
+[Fold 12/45] smote    | LightGBM | thr=0.056 | F1=0.621 | AUC=0.798 | PR-AUC=0.647 | Brier=0.213 | FN=21 | pos-rate OOF/test=0.53/0.51
+[Fold 12/45] smote    | XGBoost  | thr=0.564 | F1=0.614 | AUC=0.798 | PR-AUC=0.653 | Brier=0.193 | FN=38 | pos-rate OOF/test=0.34/0.30
+[Fold 12/45] smote    | RF       | thr=0.463 | F1=0.681 | AUC=0.824 | PR-AUC=0.677 | Brier=0.164 | FN=25 | pos-rate OOF/test=0.42/0.39
+[Fold 12/45] smote    | SVM      | thr=0.436 | F1=0.626 | AUC=0.814 | PR-AUC=0.672 | Brier=0.172 | FN=28 | pos-rate OOF/test=0.46/0.41
+[Fold 12/45] smote    | LR       | thr=0.516 | F1=0.621 | AUC=0.814 | PR-AUC=0.650 | Brier=0.175 | FN=34 | pos-rate OOF/test=0.40/0.34
+[Fold 12/45] wgan_gp  | LightGBM | thr=0.359 | F1=0.649 | AUC=0.811 | PR-AUC=0.616 | Brier=0.186 | FN=29 | pos-rate OOF/test=0.41/0.38
+[Fold 12/45] wgan_gp  | XGBoost  | thr=0.277 | F1=0.673 | AUC=0.811 | PR-AUC=0.637 | Brier=0.180 | FN=22 | pos-rate OOF/test=0.47/0.43
+[Fold 12/45] wgan_gp  | RF       | thr=0.431 | F1=0.618 | AUC=0.802 | PR-AUC=0.632 | Brier=0.173 | FN=34 | pos-rate OOF/test=0.37/0.35
+[Fold 12/45] wgan_gp  | SVM      | thr=0.262 | F1=0.642 | AUC=0.802 | PR-AUC=0.639 | Brier=0.181 | FN=28 | pos-rate OOF/test=0.48/0.39
+[Fold 12/45] wgan_gp  | LR       | thr=0.393 | F1=0.657 | AUC=0.815 | PR-AUC=0.643 | Brier=0.179 | FN=23 | pos-rate OOF/test=0.44/0.44
+[Fold 12/45] done in 5.4 min
+[Fold 13/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.672, 0.664, 0.67, 0.671])
+[Fold 13/45] none     | LightGBM | thr=0.346 | F1=0.635 | AUC=0.828 | PR-AUC=0.709 | Brier=0.169 | FN=30 | pos-rate OOF/test=0.42/0.39
+[Fold 13/45] none     | XGBoost  | thr=0.214 | F1=0.676 | AUC=0.823 | PR-AUC=0.721 | Brier=0.169 | FN=15 | pos-rate OOF/test=0.52/0.52
+[Fold 13/45] none     | RF       | thr=0.404 | F1=0.674 | AUC=0.841 | PR-AUC=0.739 | Brier=0.155 | FN=27 | pos-rate OOF/test=0.41/0.38
+[Fold 13/45] none     | SVM      | thr=0.253 | F1=0.670 | AUC=0.838 | PR-AUC=0.728 | Brier=0.155 | FN=14 | pos-rate OOF/test=0.56/0.54
+[Fold 13/45] none     | LR       | thr=0.310 | F1=0.667 | AUC=0.824 | PR-AUC=0.735 | Brier=0.156 | FN=23 | pos-rate OOF/test=0.46/0.43
+[Fold 13/45] smote    | LightGBM | thr=0.378 | F1=0.693 | AUC=0.828 | PR-AUC=0.708 | Brier=0.173 | FN=21 | pos-rate OOF/test=0.46/0.43
+[Fold 13/45] smote    | XGBoost  | thr=0.538 | F1=0.631 | AUC=0.817 | PR-AUC=0.679 | Brier=0.182 | FN=31 | pos-rate OOF/test=0.37/0.38
+[Fold 13/45] smote    | RF       | thr=0.427 | F1=0.700 | AUC=0.823 | PR-AUC=0.687 | Brier=0.164 | FN=19 | pos-rate OOF/test=0.42/0.44
+[Fold 13/45] smote    | SVM      | thr=0.453 | F1=0.658 | AUC=0.838 | PR-AUC=0.743 | Brier=0.168 | FN=18 | pos-rate OOF/test=0.50/0.50
+[Fold 13/45] smote    | LR       | thr=0.411 | F1=0.660 | AUC=0.828 | PR-AUC=0.746 | Brier=0.165 | FN=21 | pos-rate OOF/test=0.49/0.46
+[Fold 13/45] wgan_gp  | LightGBM | thr=0.278 | F1=0.698 | AUC=0.837 | PR-AUC=0.743 | Brier=0.155 | FN=16 | pos-rate OOF/test=0.52/0.48
+[Fold 13/45] wgan_gp  | XGBoost  | thr=0.282 | F1=0.686 | AUC=0.825 | PR-AUC=0.721 | Brier=0.171 | FN=20 | pos-rate OOF/test=0.46/0.45
+[Fold 13/45] wgan_gp  | RF       | thr=0.380 | F1=0.687 | AUC=0.846 | PR-AUC=0.745 | Brier=0.153 | FN=21 | pos-rate OOF/test=0.42/0.43
+[Fold 13/45] wgan_gp  | SVM      | thr=0.290 | F1=0.656 | AUC=0.843 | PR-AUC=0.731 | Brier=0.156 | FN=26 | pos-rate OOF/test=0.44/0.41
+[Fold 13/45] wgan_gp  | LR       | thr=0.373 | F1=0.657 | AUC=0.817 | PR-AUC=0.728 | Brier=0.163 | FN=24 | pos-rate OOF/test=0.45/0.43
+[Fold 13/45] done in 5.4 min
+[Fold 14/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.663, 0.653, 0.651, 0.669])
+[Fold 14/45] none     | LightGBM | thr=0.156 | F1=0.646 | AUC=0.803 | PR-AUC=0.649 | Brier=0.193 | FN=16 | pos-rate OOF/test=0.51/0.54
+[Fold 14/45] none     | XGBoost  | thr=0.225 | F1=0.661 | AUC=0.821 | PR-AUC=0.669 | Brier=0.166 | FN=12 | pos-rate OOF/test=0.55/0.56
+[Fold 14/45] none     | RF       | thr=0.462 | F1=0.697 | AUC=0.842 | PR-AUC=0.728 | Brier=0.154 | FN=27 | pos-rate OOF/test=0.34/0.35
+[Fold 14/45] none     | SVM      | thr=0.409 | F1=0.641 | AUC=0.820 | PR-AUC=0.703 | Brier=0.164 | FN=30 | pos-rate OOF/test=0.34/0.37
+[Fold 14/45] none     | LR       | thr=0.335 | F1=0.693 | AUC=0.852 | PR-AUC=0.732 | Brier=0.151 | FN=18 | pos-rate OOF/test=0.44/0.45
+[Fold 14/45] smote    | LightGBM | thr=0.213 | F1=0.651 | AUC=0.796 | PR-AUC=0.644 | Brier=0.203 | FN=18 | pos-rate OOF/test=0.48/0.50
+[Fold 14/45] smote    | XGBoost  | thr=0.371 | F1=0.648 | AUC=0.791 | PR-AUC=0.669 | Brier=0.195 | FN=21 | pos-rate OOF/test=0.45/0.47
+[Fold 14/45] smote    | RF       | thr=0.353 | F1=0.684 | AUC=0.825 | PR-AUC=0.704 | Brier=0.164 | FN=10 | pos-rate OOF/test=0.53/0.55
+[Fold 14/45] smote    | SVM      | thr=0.403 | F1=0.651 | AUC=0.822 | PR-AUC=0.695 | Brier=0.174 | FN=19 | pos-rate OOF/test=0.46/0.49
+[Fold 14/45] smote    | LR       | thr=0.501 | F1=0.693 | AUC=0.848 | PR-AUC=0.729 | Brier=0.167 | FN=20 | pos-rate OOF/test=0.41/0.43
+[Fold 14/45] wgan_gp  | LightGBM | thr=0.218 | F1=0.660 | AUC=0.801 | PR-AUC=0.661 | Brier=0.200 | FN=21 | pos-rate OOF/test=0.43/0.46
+[Fold 14/45] wgan_gp  | XGBoost  | thr=0.313 | F1=0.682 | AUC=0.816 | PR-AUC=0.674 | Brier=0.173 | FN=16 | pos-rate OOF/test=0.45/0.49
+[Fold 14/45] wgan_gp  | RF       | thr=0.405 | F1=0.703 | AUC=0.829 | PR-AUC=0.690 | Brier=0.158 | FN=18 | pos-rate OOF/test=0.43/0.44
+[Fold 14/45] wgan_gp  | SVM      | thr=0.267 | F1=0.685 | AUC=0.837 | PR-AUC=0.705 | Brier=0.158 | FN=13 | pos-rate OOF/test=0.49/0.52
+[Fold 14/45] wgan_gp  | LR       | thr=0.353 | F1=0.701 | AUC=0.851 | PR-AUC=0.716 | Brier=0.163 | FN=8 | pos-rate OOF/test=0.50/0.55
+[Fold 14/45] done in 5.4 min
+[Fold 15/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.683, 0.681, 0.635, 0.678])
+[Fold 15/45] none     | LightGBM | thr=0.336 | F1=0.692 | AUC=0.812 | PR-AUC=0.653 | Brier=0.169 | FN=15 | pos-rate OOF/test=0.46/0.49
+[Fold 15/45] none     | XGBoost  | thr=0.333 | F1=0.688 | AUC=0.824 | PR-AUC=0.685 | Brier=0.164 | FN=14 | pos-rate OOF/test=0.44/0.50
+[Fold 15/45] none     | RF       | thr=0.334 | F1=0.705 | AUC=0.822 | PR-AUC=0.655 | Brier=0.163 | FN=16 | pos-rate OOF/test=0.45/0.46
+[Fold 15/45] none     | SVM      | thr=0.211 | F1=0.672 | AUC=0.819 | PR-AUC=0.688 | Brier=0.164 | FN=10 | pos-rate OOF/test=0.62/0.57
+[Fold 15/45] none     | LR       | thr=0.315 | F1=0.687 | AUC=0.834 | PR-AUC=0.708 | Brier=0.159 | FN=20 | pos-rate OOF/test=0.45/0.44
+[Fold 15/45] smote    | LightGBM | thr=0.400 | F1=0.664 | AUC=0.815 | PR-AUC=0.648 | Brier=0.169 | FN=18 | pos-rate OOF/test=0.47/0.49
+[Fold 15/45] smote    | XGBoost  | thr=0.370 | F1=0.686 | AUC=0.813 | PR-AUC=0.627 | Brier=0.176 | FN=18 | pos-rate OOF/test=0.45/0.46
+[Fold 15/45] smote    | RF       | thr=0.410 | F1=0.685 | AUC=0.815 | PR-AUC=0.635 | Brier=0.171 | FN=15 | pos-rate OOF/test=0.47/0.50
+[Fold 15/45] smote    | SVM      | thr=0.309 | F1=0.661 | AUC=0.813 | PR-AUC=0.696 | Brier=0.176 | FN=10 | pos-rate OOF/test=0.62/0.59
+[Fold 15/45] smote    | LR       | thr=0.424 | F1=0.689 | AUC=0.834 | PR-AUC=0.701 | Brier=0.166 | FN=17 | pos-rate OOF/test=0.46/0.47
+[Fold 15/45] wgan_gp  | LightGBM | thr=0.383 | F1=0.688 | AUC=0.817 | PR-AUC=0.672 | Brier=0.171 | FN=15 | pos-rate OOF/test=0.48/0.49
+[Fold 15/45] wgan_gp  | XGBoost  | thr=0.391 | F1=0.688 | AUC=0.815 | PR-AUC=0.669 | Brier=0.172 | FN=23 | pos-rate OOF/test=0.38/0.40
+[Fold 15/45] wgan_gp  | RF       | thr=0.352 | F1=0.683 | AUC=0.813 | PR-AUC=0.657 | Brier=0.165 | FN=18 | pos-rate OOF/test=0.45/0.46
+[Fold 15/45] wgan_gp  | SVM      | thr=0.326 | F1=0.687 | AUC=0.818 | PR-AUC=0.676 | Brier=0.167 | FN=22 | pos-rate OOF/test=0.40/0.41
+[Fold 15/45] wgan_gp  | LR       | thr=0.530 | F1=0.663 | AUC=0.826 | PR-AUC=0.695 | Brier=0.163 | FN=31 | pos-rate OOF/test=0.35/0.34
+[Fold 15/45] done in 5.4 min
+[Fold 16/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.636, 0.615, 0.621, 0.623])
+[Fold 16/45] none     | LightGBM | thr=0.327 | F1=0.689 | AUC=0.838 | PR-AUC=0.715 | Brier=0.153 | FN=19 | pos-rate OOF/test=0.43/0.45
+[Fold 16/45] none     | XGBoost  | thr=0.296 | F1=0.695 | AUC=0.830 | PR-AUC=0.693 | Brier=0.161 | FN=17 | pos-rate OOF/test=0.45/0.47
+[Fold 16/45] none     | RF       | thr=0.379 | F1=0.702 | AUC=0.840 | PR-AUC=0.739 | Brier=0.153 | FN=18 | pos-rate OOF/test=0.42/0.45
+[Fold 16/45] none     | SVM      | thr=0.340 | F1=0.651 | AUC=0.802 | PR-AUC=0.730 | Brier=0.167 | FN=20 | pos-rate OOF/test=0.42/0.49
+[Fold 16/45] none     | LR       | thr=0.372 | F1=0.670 | AUC=0.827 | PR-AUC=0.743 | Brier=0.156 | FN=24 | pos-rate OOF/test=0.39/0.42
+[Fold 16/45] smote    | LightGBM | thr=0.406 | F1=0.673 | AUC=0.831 | PR-AUC=0.707 | Brier=0.165 | FN=20 | pos-rate OOF/test=0.46/0.46
+[Fold 16/45] smote    | XGBoost  | thr=0.495 | F1=0.636 | AUC=0.826 | PR-AUC=0.727 | Brier=0.179 | FN=27 | pos-rate OOF/test=0.41/0.42
+[Fold 16/45] smote    | RF       | thr=0.484 | F1=0.691 | AUC=0.845 | PR-AUC=0.743 | Brier=0.158 | FN=23 | pos-rate OOF/test=0.41/0.41
+[Fold 16/45] smote    | SVM      | thr=0.409 | F1=0.633 | AUC=0.808 | PR-AUC=0.730 | Brier=0.190 | FN=14 | pos-rate OOF/test=0.53/0.59
+[Fold 16/45] smote    | LR       | thr=0.384 | F1=0.649 | AUC=0.823 | PR-AUC=0.742 | Brier=0.177 | FN=16 | pos-rate OOF/test=0.53/0.54
+[Fold 16/45] wgan_gp  | LightGBM | thr=0.304 | F1=0.710 | AUC=0.846 | PR-AUC=0.751 | Brier=0.148 | FN=13 | pos-rate OOF/test=0.51/0.50
+[Fold 16/45] wgan_gp  | XGBoost  | thr=0.368 | F1=0.703 | AUC=0.857 | PR-AUC=0.766 | Brier=0.162 | FN=13 | pos-rate OOF/test=0.52/0.50
+[Fold 16/45] wgan_gp  | RF       | thr=0.369 | F1=0.710 | AUC=0.845 | PR-AUC=0.755 | Brier=0.152 | FN=14 | pos-rate OOF/test=0.46/0.48
+[Fold 16/45] wgan_gp  | SVM      | thr=0.223 | F1=0.667 | AUC=0.818 | PR-AUC=0.712 | Brier=0.163 | FN=10 | pos-rate OOF/test=0.58/0.59
+[Fold 16/45] wgan_gp  | LR       | thr=0.361 | F1=0.664 | AUC=0.838 | PR-AUC=0.746 | Brier=0.163 | FN=17 | pos-rate OOF/test=0.49/0.51
+[Fold 16/45] done in 5.4 min
+[Fold 17/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.687, 0.681, 0.674, 0.689])
+[Fold 17/45] none     | LightGBM | thr=0.354 | F1=0.644 | AUC=0.802 | PR-AUC=0.669 | Brier=0.174 | FN=32 | pos-rate OOF/test=0.43/0.34
+[Fold 17/45] none     | XGBoost  | thr=0.333 | F1=0.642 | AUC=0.811 | PR-AUC=0.676 | Brier=0.174 | FN=29 | pos-rate OOF/test=0.46/0.38
+[Fold 17/45] none     | RF       | thr=0.350 | F1=0.639 | AUC=0.811 | PR-AUC=0.666 | Brier=0.169 | FN=28 | pos-rate OOF/test=0.46/0.40
+[Fold 17/45] none     | SVM      | thr=0.244 | F1=0.716 | AUC=0.849 | PR-AUC=0.730 | Brier=0.150 | FN=12 | pos-rate OOF/test=0.56/0.49
+[Fold 17/45] none     | LR       | thr=0.240 | F1=0.704 | AUC=0.852 | PR-AUC=0.715 | Brier=0.151 | FN=14 | pos-rate OOF/test=0.55/0.48
+[Fold 17/45] smote    | LightGBM | thr=0.330 | F1=0.657 | AUC=0.828 | PR-AUC=0.679 | Brier=0.163 | FN=21 | pos-rate OOF/test=0.54/0.46
+[Fold 17/45] smote    | XGBoost  | thr=0.445 | F1=0.670 | AUC=0.838 | PR-AUC=0.714 | Brier=0.159 | FN=24 | pos-rate OOF/test=0.46/0.41
+[Fold 17/45] smote    | RF       | thr=0.400 | F1=0.704 | AUC=0.835 | PR-AUC=0.677 | Brier=0.158 | FN=19 | pos-rate OOF/test=0.47/0.43
+[Fold 17/45] smote    | SVM      | thr=0.408 | F1=0.712 | AUC=0.843 | PR-AUC=0.731 | Brier=0.157 | FN=11 | pos-rate OOF/test=0.55/0.51
+[Fold 17/45] smote    | LR       | thr=0.371 | F1=0.700 | AUC=0.850 | PR-AUC=0.714 | Brier=0.156 | FN=12 | pos-rate OOF/test=0.55/0.51
+[Fold 17/45] wgan_gp  | LightGBM | thr=0.303 | F1=0.629 | AUC=0.810 | PR-AUC=0.675 | Brier=0.174 | FN=28 | pos-rate OOF/test=0.48/0.41
+[Fold 17/45] wgan_gp  | XGBoost  | thr=0.356 | F1=0.674 | AUC=0.822 | PR-AUC=0.683 | Brier=0.169 | FN=24 | pos-rate OOF/test=0.43/0.41
+[Fold 17/45] wgan_gp  | RF       | thr=0.460 | F1=0.606 | AUC=0.816 | PR-AUC=0.670 | Brier=0.166 | FN=39 | pos-rate OOF/test=0.35/0.30
+[Fold 17/45] wgan_gp  | SVM      | thr=0.241 | F1=0.732 | AUC=0.856 | PR-AUC=0.723 | Brier=0.152 | FN=11 | pos-rate OOF/test=0.51/0.48
+[Fold 17/45] wgan_gp  | LR       | thr=0.228 | F1=0.692 | AUC=0.853 | PR-AUC=0.706 | Brier=0.151 | FN=8 | pos-rate OOF/test=0.60/0.57
+[Fold 17/45] done in 5.3 min
+[Fold 18/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.643, 0.667, 0.639, 0.626])
+[Fold 18/45] none     | LightGBM | thr=0.292 | F1=0.611 | AUC=0.792 | PR-AUC=0.666 | Brier=0.185 | FN=27 | pos-rate OOF/test=0.45/0.45
+[Fold 18/45] none     | XGBoost  | thr=0.259 | F1=0.655 | AUC=0.797 | PR-AUC=0.681 | Brier=0.178 | FN=17 | pos-rate OOF/test=0.46/0.51
+[Fold 18/45] none     | RF       | thr=0.308 | F1=0.642 | AUC=0.811 | PR-AUC=0.678 | Brier=0.167 | FN=19 | pos-rate OOF/test=0.48/0.50
+[Fold 18/45] none     | SVM      | thr=0.371 | F1=0.614 | AUC=0.815 | PR-AUC=0.688 | Brier=0.167 | FN=31 | pos-rate OOF/test=0.40/0.39
+[Fold 18/45] none     | LR       | thr=0.363 | F1=0.591 | AUC=0.799 | PR-AUC=0.697 | Brier=0.170 | FN=34 | pos-rate OOF/test=0.39/0.38
+[Fold 18/45] smote    | LightGBM | thr=0.140 | F1=0.634 | AUC=0.772 | PR-AUC=0.644 | Brier=0.225 | FN=18 | pos-rate OOF/test=0.48/0.53
+[Fold 18/45] smote    | XGBoost  | thr=0.458 | F1=0.655 | AUC=0.803 | PR-AUC=0.666 | Brier=0.192 | FN=17 | pos-rate OOF/test=0.46/0.51
+[Fold 18/45] smote    | RF       | thr=0.400 | F1=0.679 | AUC=0.818 | PR-AUC=0.673 | Brier=0.168 | FN=16 | pos-rate OOF/test=0.46/0.49
+[Fold 18/45] smote    | SVM      | thr=0.483 | F1=0.635 | AUC=0.803 | PR-AUC=0.652 | Brier=0.184 | FN=22 | pos-rate OOF/test=0.47/0.48
+[Fold 18/45] smote    | LR       | thr=0.516 | F1=0.622 | AUC=0.805 | PR-AUC=0.698 | Brier=0.181 | FN=29 | pos-rate OOF/test=0.38/0.41
+[Fold 18/45] wgan_gp  | LightGBM | thr=0.390 | F1=0.599 | AUC=0.784 | PR-AUC=0.642 | Brier=0.192 | FN=33 | pos-rate OOF/test=0.40/0.38
+[Fold 18/45] wgan_gp  | XGBoost  | thr=0.224 | F1=0.635 | AUC=0.786 | PR-AUC=0.625 | Brier=0.185 | FN=15 | pos-rate OOF/test=0.49/0.56
+[Fold 18/45] wgan_gp  | RF       | thr=0.338 | F1=0.645 | AUC=0.803 | PR-AUC=0.639 | Brier=0.172 | FN=18 | pos-rate OOF/test=0.48/0.51
+[Fold 18/45] wgan_gp  | SVM      | thr=0.345 | F1=0.642 | AUC=0.812 | PR-AUC=0.657 | Brier=0.170 | FN=28 | pos-rate OOF/test=0.40/0.39
+[Fold 18/45] wgan_gp  | LR       | thr=0.347 | F1=0.664 | AUC=0.805 | PR-AUC=0.707 | Brier=0.176 | FN=17 | pos-rate OOF/test=0.49/0.50
+[Fold 18/45] done in 5.2 min
+[Fold 19/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.656, 0.662, 0.644, 0.677])
+[Fold 19/45] none     | LightGBM | thr=0.358 | F1=0.713 | AUC=0.836 | PR-AUC=0.723 | Brier=0.163 | FN=18 | pos-rate OOF/test=0.43/0.44
+[Fold 19/45] none     | XGBoost  | thr=0.290 | F1=0.712 | AUC=0.848 | PR-AUC=0.750 | Brier=0.147 | FN=12 | pos-rate OOF/test=0.50/0.50
+[Fold 19/45] none     | RF       | thr=0.233 | F1=0.672 | AUC=0.848 | PR-AUC=0.758 | Brier=0.151 | FN=8 | pos-rate OOF/test=0.60/0.60
+[Fold 19/45] none     | SVM      | thr=0.225 | F1=0.667 | AUC=0.830 | PR-AUC=0.720 | Brier=0.156 | FN=11 | pos-rate OOF/test=0.58/0.57
+[Fold 19/45] none     | LR       | thr=0.286 | F1=0.657 | AUC=0.818 | PR-AUC=0.737 | Brier=0.157 | FN=21 | pos-rate OOF/test=0.48/0.47
+[Fold 19/45] smote    | LightGBM | thr=0.441 | F1=0.704 | AUC=0.839 | PR-AUC=0.741 | Brier=0.160 | FN=20 | pos-rate OOF/test=0.40/0.43
+[Fold 19/45] smote    | XGBoost  | thr=0.521 | F1=0.697 | AUC=0.842 | PR-AUC=0.747 | Brier=0.158 | FN=22 | pos-rate OOF/test=0.41/0.41
+[Fold 19/45] smote    | RF       | thr=0.404 | F1=0.716 | AUC=0.849 | PR-AUC=0.740 | Brier=0.154 | FN=13 | pos-rate OOF/test=0.51/0.49
+[Fold 19/45] smote    | SVM      | thr=0.468 | F1=0.654 | AUC=0.819 | PR-AUC=0.711 | Brier=0.175 | FN=19 | pos-rate OOF/test=0.50/0.50
+[Fold 19/45] smote    | LR       | thr=0.423 | F1=0.673 | AUC=0.819 | PR-AUC=0.733 | Brier=0.169 | FN=20 | pos-rate OOF/test=0.50/0.46
+[Fold 19/45] wgan_gp  | LightGBM | thr=0.353 | F1=0.680 | AUC=0.837 | PR-AUC=0.725 | Brier=0.153 | FN=22 | pos-rate OOF/test=0.40/0.43
+[Fold 19/45] wgan_gp  | XGBoost  | thr=0.225 | F1=0.679 | AUC=0.851 | PR-AUC=0.761 | Brier=0.144 | FN=14 | pos-rate OOF/test=0.53/0.52
+[Fold 19/45] wgan_gp  | RF       | thr=0.296 | F1=0.684 | AUC=0.853 | PR-AUC=0.759 | Brier=0.150 | FN=11 | pos-rate OOF/test=0.50/0.55
+[Fold 19/45] wgan_gp  | SVM      | thr=0.202 | F1=0.680 | AUC=0.832 | PR-AUC=0.713 | Brier=0.158 | FN=8 | pos-rate OOF/test=0.60/0.59
+[Fold 19/45] wgan_gp  | LR       | thr=0.398 | F1=0.690 | AUC=0.819 | PR-AUC=0.739 | Brier=0.166 | FN=21 | pos-rate OOF/test=0.45/0.43
+[Fold 19/45] done in 5.7 min
+[Fold 20/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.693, 0.678, 0.665, 0.689])
+[Fold 20/45] none     | LightGBM | thr=0.208 | F1=0.660 | AUC=0.803 | PR-AUC=0.656 | Brier=0.184 | FN=22 | pos-rate OOF/test=0.52/0.45
+[Fold 20/45] none     | XGBoost  | thr=0.209 | F1=0.704 | AUC=0.806 | PR-AUC=0.686 | Brier=0.184 | FN=19 | pos-rate OOF/test=0.50/0.43
+[Fold 20/45] none     | RF       | thr=0.358 | F1=0.649 | AUC=0.833 | PR-AUC=0.727 | Brier=0.156 | FN=27 | pos-rate OOF/test=0.44/0.40
+[Fold 20/45] none     | SVM      | thr=0.355 | F1=0.678 | AUC=0.843 | PR-AUC=0.726 | Brier=0.155 | FN=28 | pos-rate OOF/test=0.40/0.36
+[Fold 20/45] none     | LR       | thr=0.333 | F1=0.713 | AUC=0.847 | PR-AUC=0.725 | Brier=0.150 | FN=22 | pos-rate OOF/test=0.42/0.39
+[Fold 20/45] smote    | LightGBM | thr=0.434 | F1=0.618 | AUC=0.798 | PR-AUC=0.678 | Brier=0.178 | FN=25 | pos-rate OOF/test=0.48/0.46
+[Fold 20/45] smote    | XGBoost  | thr=0.358 | F1=0.649 | AUC=0.805 | PR-AUC=0.654 | Brier=0.195 | FN=28 | pos-rate OOF/test=0.44/0.39
+[Fold 20/45] smote    | RF       | thr=0.522 | F1=0.639 | AUC=0.819 | PR-AUC=0.678 | Brier=0.164 | FN=35 | pos-rate OOF/test=0.38/0.31
+[Fold 20/45] smote    | SVM      | thr=0.434 | F1=0.679 | AUC=0.836 | PR-AUC=0.729 | Brier=0.163 | FN=16 | pos-rate OOF/test=0.53/0.49
+[Fold 20/45] smote    | LR       | thr=0.344 | F1=0.693 | AUC=0.848 | PR-AUC=0.724 | Brier=0.157 | FN=10 | pos-rate OOF/test=0.59/0.54
+[Fold 20/45] wgan_gp  | LightGBM | thr=0.276 | F1=0.673 | AUC=0.827 | PR-AUC=0.708 | Brier=0.170 | FN=23 | pos-rate OOF/test=0.46/0.42
+[Fold 20/45] wgan_gp  | XGBoost  | thr=0.310 | F1=0.698 | AUC=0.837 | PR-AUC=0.716 | Brier=0.164 | FN=22 | pos-rate OOF/test=0.46/0.40
+[Fold 20/45] wgan_gp  | RF       | thr=0.400 | F1=0.670 | AUC=0.831 | PR-AUC=0.715 | Brier=0.158 | FN=27 | pos-rate OOF/test=0.40/0.38
+[Fold 20/45] wgan_gp  | SVM      | thr=0.257 | F1=0.743 | AUC=0.860 | PR-AUC=0.748 | Brier=0.154 | FN=14 | pos-rate OOF/test=0.50/0.44
+[Fold 20/45] wgan_gp  | LR       | thr=0.482 | F1=0.674 | AUC=0.848 | PR-AUC=0.726 | Brier=0.151 | FN=30 | pos-rate OOF/test=0.39/0.34
+[Fold 20/45] done in 5.3 min
+[Fold 21/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.686, 0.662, 0.671, 0.677])
+[Fold 21/45] none     | LightGBM | thr=0.378 | F1=0.670 | AUC=0.818 | PR-AUC=0.647 | Brier=0.170 | FN=23 | pos-rate OOF/test=0.39/0.42
+[Fold 21/45] none     | XGBoost  | thr=0.262 | F1=0.658 | AUC=0.820 | PR-AUC=0.650 | Brier=0.168 | FN=17 | pos-rate OOF/test=0.50/0.51
+[Fold 21/45] none     | RF       | thr=0.328 | F1=0.673 | AUC=0.830 | PR-AUC=0.685 | Brier=0.160 | FN=15 | pos-rate OOF/test=0.47/0.51
+[Fold 21/45] none     | SVM      | thr=0.308 | F1=0.638 | AUC=0.823 | PR-AUC=0.690 | Brier=0.164 | FN=21 | pos-rate OOF/test=0.46/0.48
+[Fold 21/45] none     | LR       | thr=0.377 | F1=0.649 | AUC=0.835 | PR-AUC=0.717 | Brier=0.159 | FN=28 | pos-rate OOF/test=0.38/0.39
+[Fold 21/45] smote    | LightGBM | thr=0.354 | F1=0.667 | AUC=0.810 | PR-AUC=0.632 | Brier=0.182 | FN=17 | pos-rate OOF/test=0.44/0.50
+[Fold 21/45] smote    | XGBoost  | thr=0.358 | F1=0.679 | AUC=0.824 | PR-AUC=0.668 | Brier=0.173 | FN=14 | pos-rate OOF/test=0.47/0.52
+[Fold 21/45] smote    | RF       | thr=0.415 | F1=0.667 | AUC=0.827 | PR-AUC=0.690 | Brier=0.166 | FN=18 | pos-rate OOF/test=0.46/0.48
+[Fold 21/45] smote    | SVM      | thr=0.411 | F1=0.655 | AUC=0.810 | PR-AUC=0.668 | Brier=0.181 | FN=15 | pos-rate OOF/test=0.52/0.54
+[Fold 21/45] smote    | LR       | thr=0.458 | F1=0.670 | AUC=0.835 | PR-AUC=0.717 | Brier=0.173 | FN=20 | pos-rate OOF/test=0.44/0.46
+[Fold 21/45] wgan_gp  | LightGBM | thr=0.259 | F1=0.688 | AUC=0.816 | PR-AUC=0.650 | Brier=0.171 | FN=14 | pos-rate OOF/test=0.48/0.50
+[Fold 21/45] wgan_gp  | XGBoost  | thr=0.222 | F1=0.641 | AUC=0.809 | PR-AUC=0.644 | Brier=0.173 | FN=14 | pos-rate OOF/test=0.53/0.57
+[Fold 21/45] wgan_gp  | RF       | thr=0.355 | F1=0.667 | AUC=0.822 | PR-AUC=0.669 | Brier=0.165 | FN=17 | pos-rate OOF/test=0.46/0.50
+[Fold 21/45] wgan_gp  | SVM      | thr=0.342 | F1=0.657 | AUC=0.811 | PR-AUC=0.660 | Brier=0.173 | FN=23 | pos-rate OOF/test=0.39/0.44
+[Fold 21/45] wgan_gp  | LR       | thr=0.495 | F1=0.646 | AUC=0.832 | PR-AUC=0.711 | Brier=0.170 | FN=28 | pos-rate OOF/test=0.38/0.39
+[Fold 21/45] done in 5.2 min
+[Fold 22/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.601, 0.57, 0.584, 0.587])
+[Fold 22/45] none     | LightGBM | thr=0.261 | F1=0.664 | AUC=0.827 | PR-AUC=0.752 | Brier=0.158 | FN=17 | pos-rate OOF/test=0.52/0.51
+[Fold 22/45] none     | XGBoost  | thr=0.263 | F1=0.667 | AUC=0.818 | PR-AUC=0.728 | Brier=0.165 | FN=17 | pos-rate OOF/test=0.50/0.50
+[Fold 22/45] none     | RF       | thr=0.307 | F1=0.658 | AUC=0.817 | PR-AUC=0.729 | Brier=0.162 | FN=17 | pos-rate OOF/test=0.49/0.52
+[Fold 22/45] none     | SVM      | thr=0.297 | F1=0.618 | AUC=0.799 | PR-AUC=0.710 | Brier=0.171 | FN=26 | pos-rate OOF/test=0.48/0.46
+[Fold 22/45] none     | LR       | thr=0.263 | F1=0.679 | AUC=0.820 | PR-AUC=0.732 | Brier=0.163 | FN=17 | pos-rate OOF/test=0.50/0.49
+[Fold 22/45] smote    | LightGBM | thr=0.411 | F1=0.679 | AUC=0.828 | PR-AUC=0.743 | Brier=0.173 | FN=15 | pos-rate OOF/test=0.52/0.51
+[Fold 22/45] smote    | XGBoost  | thr=0.366 | F1=0.657 | AUC=0.812 | PR-AUC=0.713 | Brier=0.176 | FN=22 | pos-rate OOF/test=0.48/0.46
+[Fold 22/45] smote    | RF       | thr=0.444 | F1=0.683 | AUC=0.822 | PR-AUC=0.722 | Brier=0.165 | FN=22 | pos-rate OOF/test=0.48/0.43
+[Fold 22/45] smote    | SVM      | thr=0.399 | F1=0.615 | AUC=0.786 | PR-AUC=0.683 | Brier=0.193 | FN=23 | pos-rate OOF/test=0.54/0.50
+[Fold 22/45] smote    | LR       | thr=0.408 | F1=0.695 | AUC=0.818 | PR-AUC=0.733 | Brier=0.174 | FN=16 | pos-rate OOF/test=0.50/0.48
+[Fold 22/45] wgan_gp  | LightGBM | thr=0.291 | F1=0.648 | AUC=0.816 | PR-AUC=0.717 | Brier=0.162 | FN=20 | pos-rate OOF/test=0.52/0.49
+[Fold 22/45] wgan_gp  | XGBoost  | thr=0.290 | F1=0.670 | AUC=0.795 | PR-AUC=0.678 | Brier=0.182 | FN=20 | pos-rate OOF/test=0.46/0.46
+[Fold 22/45] wgan_gp  | RF       | thr=0.380 | F1=0.667 | AUC=0.819 | PR-AUC=0.697 | Brier=0.163 | FN=24 | pos-rate OOF/test=0.45/0.42
+[Fold 22/45] wgan_gp  | SVM      | thr=0.301 | F1=0.633 | AUC=0.820 | PR-AUC=0.701 | Brier=0.166 | FN=27 | pos-rate OOF/test=0.46/0.43
+[Fold 22/45] wgan_gp  | LR       | thr=0.307 | F1=0.673 | AUC=0.824 | PR-AUC=0.746 | Brier=0.171 | FN=15 | pos-rate OOF/test=0.51/0.52
+[Fold 22/45] done in 5.3 min
+[Fold 23/45] WGAN-GP config -> lr0.0002_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.682, 0.694, 0.713, 0.694])
+[Fold 23/45] none     | LightGBM | thr=0.361 | F1=0.712 | AUC=0.815 | PR-AUC=0.661 | Brier=0.164 | FN=16 | pos-rate OOF/test=0.43/0.45
+[Fold 23/45] none     | XGBoost  | thr=0.141 | F1=0.615 | AUC=0.791 | PR-AUC=0.639 | Brier=0.185 | FN=14 | pos-rate OOF/test=0.56/0.61
+[Fold 23/45] none     | RF       | thr=0.310 | F1=0.658 | AUC=0.810 | PR-AUC=0.670 | Brier=0.167 | FN=14 | pos-rate OOF/test=0.49/0.54
+[Fold 23/45] none     | SVM      | thr=0.278 | F1=0.673 | AUC=0.822 | PR-AUC=0.720 | Brier=0.159 | FN=14 | pos-rate OOF/test=0.52/0.52
+[Fold 23/45] none     | LR       | thr=0.265 | F1=0.643 | AUC=0.814 | PR-AUC=0.656 | Brier=0.166 | FN=18 | pos-rate OOF/test=0.51/0.52
+[Fold 23/45] smote    | LightGBM | thr=0.097 | F1=0.647 | AUC=0.756 | PR-AUC=0.590 | Brier=0.238 | FN=14 | pos-rate OOF/test=0.52/0.56
+[Fold 23/45] smote    | XGBoost  | thr=0.264 | F1=0.643 | AUC=0.786 | PR-AUC=0.625 | Brier=0.196 | FN=16 | pos-rate OOF/test=0.50/0.54
+[Fold 23/45] smote    | RF       | thr=0.342 | F1=0.655 | AUC=0.802 | PR-AUC=0.633 | Brier=0.178 | FN=12 | pos-rate OOF/test=0.54/0.57
+[Fold 23/45] smote    | SVM      | thr=0.362 | F1=0.661 | AUC=0.807 | PR-AUC=0.711 | Brier=0.187 | FN=9 | pos-rate OOF/test=0.57/0.60
+[Fold 23/45] smote    | LR       | thr=0.455 | F1=0.654 | AUC=0.811 | PR-AUC=0.656 | Brier=0.180 | FN=22 | pos-rate OOF/test=0.44/0.45
+[Fold 23/45] wgan_gp  | LightGBM | thr=0.289 | F1=0.643 | AUC=0.811 | PR-AUC=0.683 | Brier=0.172 | FN=15 | pos-rate OOF/test=0.54/0.55
+[Fold 23/45] wgan_gp  | XGBoost  | thr=0.301 | F1=0.679 | AUC=0.805 | PR-AUC=0.646 | Brier=0.181 | FN=15 | pos-rate OOF/test=0.49/0.50
+[Fold 23/45] wgan_gp  | RF       | thr=0.320 | F1=0.655 | AUC=0.821 | PR-AUC=0.671 | Brier=0.167 | FN=12 | pos-rate OOF/test=0.53/0.57
+[Fold 23/45] wgan_gp  | SVM      | thr=0.255 | F1=0.678 | AUC=0.824 | PR-AUC=0.716 | Brier=0.167 | FN=12 | pos-rate OOF/test=0.55/0.54
+[Fold 23/45] wgan_gp  | LR       | thr=0.393 | F1=0.660 | AUC=0.819 | PR-AUC=0.666 | Brier=0.169 | FN=18 | pos-rate OOF/test=0.47/0.49
+[Fold 23/45] done in 5.3 min
+[Fold 24/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.69, 0.685, 0.673, 0.7])
+[Fold 24/45] none     | LightGBM | thr=0.371 | F1=0.717 | AUC=0.848 | PR-AUC=0.736 | Brier=0.161 | FN=22 | pos-rate OOF/test=0.40/0.38
+[Fold 24/45] none     | XGBoost  | thr=0.326 | F1=0.677 | AUC=0.831 | PR-AUC=0.702 | Brier=0.163 | FN=22 | pos-rate OOF/test=0.44/0.43
+[Fold 24/45] none     | RF       | thr=0.362 | F1=0.677 | AUC=0.841 | PR-AUC=0.708 | Brier=0.157 | FN=24 | pos-rate OOF/test=0.42/0.40
+[Fold 24/45] none     | SVM      | thr=0.295 | F1=0.693 | AUC=0.853 | PR-AUC=0.710 | Brier=0.155 | FN=18 | pos-rate OOF/test=0.48/0.45
+[Fold 24/45] none     | LR       | thr=0.369 | F1=0.689 | AUC=0.856 | PR-AUC=0.753 | Brier=0.149 | FN=26 | pos-rate OOF/test=0.38/0.37
+[Fold 24/45] smote    | LightGBM | thr=0.483 | F1=0.612 | AUC=0.809 | PR-AUC=0.688 | Brier=0.177 | FN=33 | pos-rate OOF/test=0.41/0.37
+[Fold 24/45] smote    | XGBoost  | thr=0.416 | F1=0.663 | AUC=0.819 | PR-AUC=0.695 | Brier=0.170 | FN=20 | pos-rate OOF/test=0.49/0.46
+[Fold 24/45] smote    | RF       | thr=0.404 | F1=0.697 | AUC=0.827 | PR-AUC=0.665 | Brier=0.162 | FN=19 | pos-rate OOF/test=0.47/0.44
+[Fold 24/45] smote    | SVM      | thr=0.466 | F1=0.702 | AUC=0.861 | PR-AUC=0.709 | Brier=0.155 | FN=16 | pos-rate OOF/test=0.46/0.46
+[Fold 24/45] smote    | LR       | thr=0.500 | F1=0.702 | AUC=0.857 | PR-AUC=0.762 | Brier=0.158 | FN=23 | pos-rate OOF/test=0.40/0.39
+[Fold 24/45] wgan_gp  | LightGBM | thr=0.441 | F1=0.685 | AUC=0.848 | PR-AUC=0.672 | Brier=0.165 | FN=27 | pos-rate OOF/test=0.38/0.36
+[Fold 24/45] wgan_gp  | XGBoost  | thr=0.417 | F1=0.659 | AUC=0.846 | PR-AUC=0.668 | Brier=0.162 | FN=32 | pos-rate OOF/test=0.39/0.33
+[Fold 24/45] wgan_gp  | RF       | thr=0.303 | F1=0.692 | AUC=0.847 | PR-AUC=0.695 | Brier=0.156 | FN=17 | pos-rate OOF/test=0.50/0.46
+[Fold 24/45] wgan_gp  | SVM      | thr=0.267 | F1=0.690 | AUC=0.855 | PR-AUC=0.714 | Brier=0.155 | FN=19 | pos-rate OOF/test=0.51/0.45
+[Fold 24/45] wgan_gp  | LR       | thr=0.420 | F1=0.705 | AUC=0.856 | PR-AUC=0.752 | Brier=0.151 | FN=21 | pos-rate OOF/test=0.42/0.41
+[Fold 24/45] done in 5.5 min
+[Fold 25/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.613, 0.646, 0.635, 0.61])
+[Fold 25/45] none     | LightGBM | thr=0.413 | F1=0.618 | AUC=0.810 | PR-AUC=0.666 | Brier=0.170 | FN=35 | pos-rate OOF/test=0.37/0.34
+[Fold 25/45] none     | XGBoost  | thr=0.366 | F1=0.663 | AUC=0.822 | PR-AUC=0.709 | Brier=0.162 | FN=23 | pos-rate OOF/test=0.45/0.44
+[Fold 25/45] none     | RF       | thr=0.385 | F1=0.673 | AUC=0.814 | PR-AUC=0.681 | Brier=0.166 | FN=24 | pos-rate OOF/test=0.42/0.41
+[Fold 25/45] none     | SVM      | thr=0.237 | F1=0.661 | AUC=0.825 | PR-AUC=0.687 | Brier=0.161 | FN=15 | pos-rate OOF/test=0.55/0.54
+[Fold 25/45] none     | LR       | thr=0.300 | F1=0.670 | AUC=0.809 | PR-AUC=0.680 | Brier=0.163 | FN=24 | pos-rate OOF/test=0.46/0.42
+[Fold 25/45] smote    | LightGBM | thr=0.359 | F1=0.691 | AUC=0.808 | PR-AUC=0.652 | Brier=0.174 | FN=15 | pos-rate OOF/test=0.51/0.50
+[Fold 25/45] smote    | XGBoost  | thr=0.505 | F1=0.673 | AUC=0.808 | PR-AUC=0.674 | Brier=0.177 | FN=20 | pos-rate OOF/test=0.44/0.46
+[Fold 25/45] smote    | RF       | thr=0.433 | F1=0.683 | AUC=0.795 | PR-AUC=0.613 | Brier=0.177 | FN=21 | pos-rate OOF/test=0.47/0.44
+[Fold 25/45] smote    | SVM      | thr=0.327 | F1=0.647 | AUC=0.804 | PR-AUC=0.675 | Brier=0.178 | FN=12 | pos-rate OOF/test=0.58/0.59
+[Fold 25/45] smote    | LR       | thr=0.439 | F1=0.654 | AUC=0.812 | PR-AUC=0.687 | Brier=0.170 | FN=23 | pos-rate OOF/test=0.47/0.45
+[Fold 25/45] wgan_gp  | LightGBM | thr=0.444 | F1=0.687 | AUC=0.819 | PR-AUC=0.688 | Brier=0.162 | FN=23 | pos-rate OOF/test=0.40/0.41
+[Fold 25/45] wgan_gp  | XGBoost  | thr=0.413 | F1=0.680 | AUC=0.824 | PR-AUC=0.711 | Brier=0.160 | FN=23 | pos-rate OOF/test=0.43/0.42
+[Fold 25/45] wgan_gp  | RF       | thr=0.359 | F1=0.705 | AUC=0.814 | PR-AUC=0.686 | Brier=0.166 | FN=16 | pos-rate OOF/test=0.47/0.47
+[Fold 25/45] wgan_gp  | SVM      | thr=0.255 | F1=0.688 | AUC=0.814 | PR-AUC=0.703 | Brier=0.166 | FN=16 | pos-rate OOF/test=0.50/0.49
+[Fold 25/45] wgan_gp  | LR       | thr=0.442 | F1=0.678 | AUC=0.813 | PR-AUC=0.700 | Brier=0.164 | FN=28 | pos-rate OOF/test=0.42/0.36
+[Fold 25/45] done in 5.5 min
+[Fold 26/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.656, 0.656, 0.644, 0.627])
+[Fold 26/45] none     | LightGBM | thr=0.262 | F1=0.641 | AUC=0.798 | PR-AUC=0.673 | Brier=0.170 | FN=23 | pos-rate OOF/test=0.49/0.46
+[Fold 26/45] none     | XGBoost  | thr=0.278 | F1=0.624 | AUC=0.796 | PR-AUC=0.681 | Brier=0.176 | FN=25 | pos-rate OOF/test=0.48/0.45
+[Fold 26/45] none     | RF       | thr=0.379 | F1=0.694 | AUC=0.844 | PR-AUC=0.729 | Brier=0.152 | FN=21 | pos-rate OOF/test=0.44/0.42
+[Fold 26/45] none     | SVM      | thr=0.320 | F1=0.670 | AUC=0.842 | PR-AUC=0.734 | Brier=0.154 | FN=20 | pos-rate OOF/test=0.46/0.46
+[Fold 26/45] none     | LR       | thr=0.367 | F1=0.688 | AUC=0.853 | PR-AUC=0.744 | Brier=0.149 | FN=24 | pos-rate OOF/test=0.38/0.39
+[Fold 26/45] smote    | LightGBM | thr=0.489 | F1=0.684 | AUC=0.817 | PR-AUC=0.701 | Brier=0.166 | FN=23 | pos-rate OOF/test=0.45/0.41
+[Fold 26/45] smote    | XGBoost  | thr=0.302 | F1=0.626 | AUC=0.807 | PR-AUC=0.707 | Brier=0.173 | FN=23 | pos-rate OOF/test=0.51/0.48
+[Fold 26/45] smote    | RF       | thr=0.351 | F1=0.667 | AUC=0.843 | PR-AUC=0.743 | Brier=0.157 | FN=14 | pos-rate OOF/test=0.58/0.53
+[Fold 26/45] smote    | SVM      | thr=0.407 | F1=0.667 | AUC=0.840 | PR-AUC=0.717 | Brier=0.160 | FN=20 | pos-rate OOF/test=0.47/0.46
+[Fold 26/45] smote    | LR       | thr=0.527 | F1=0.670 | AUC=0.850 | PR-AUC=0.739 | Brier=0.161 | FN=27 | pos-rate OOF/test=0.38/0.38
+[Fold 26/45] wgan_gp  | LightGBM | thr=0.243 | F1=0.657 | AUC=0.810 | PR-AUC=0.679 | Brier=0.170 | FN=19 | pos-rate OOF/test=0.53/0.48
+[Fold 26/45] wgan_gp  | XGBoost  | thr=0.225 | F1=0.642 | AUC=0.794 | PR-AUC=0.675 | Brier=0.179 | FN=21 | pos-rate OOF/test=0.53/0.48
+[Fold 26/45] wgan_gp  | RF       | thr=0.396 | F1=0.677 | AUC=0.832 | PR-AUC=0.721 | Brier=0.158 | FN=21 | pos-rate OOF/test=0.44/0.44
+[Fold 26/45] wgan_gp  | SVM      | thr=0.205 | F1=0.658 | AUC=0.838 | PR-AUC=0.688 | Brier=0.157 | FN=11 | pos-rate OOF/test=0.61/0.58
+[Fold 26/45] wgan_gp  | LR       | thr=0.485 | F1=0.695 | AUC=0.844 | PR-AUC=0.742 | Brier=0.163 | FN=23 | pos-rate OOF/test=0.38/0.39
+[Fold 26/45] done in 5.2 min
+[Fold 27/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.67, 0.663, 0.642, 0.658])
+[Fold 27/45] none     | LightGBM | thr=0.311 | F1=0.663 | AUC=0.811 | PR-AUC=0.645 | Brier=0.168 | FN=21 | pos-rate OOF/test=0.45/0.45
+[Fold 27/45] none     | XGBoost  | thr=0.273 | F1=0.664 | AUC=0.813 | PR-AUC=0.674 | Brier=0.166 | FN=17 | pos-rate OOF/test=0.50/0.50
+[Fold 27/45] none     | RF       | thr=0.274 | F1=0.667 | AUC=0.811 | PR-AUC=0.644 | Brier=0.169 | FN=18 | pos-rate OOF/test=0.51/0.48
+[Fold 27/45] none     | SVM      | thr=0.408 | F1=0.611 | AUC=0.821 | PR-AUC=0.671 | Brier=0.168 | FN=34 | pos-rate OOF/test=0.35/0.36
+[Fold 27/45] none     | LR       | thr=0.297 | F1=0.697 | AUC=0.822 | PR-AUC=0.702 | Brier=0.164 | FN=13 | pos-rate OOF/test=0.48/0.50
+[Fold 27/45] smote    | LightGBM | thr=0.240 | F1=0.654 | AUC=0.808 | PR-AUC=0.672 | Brier=0.177 | FN=19 | pos-rate OOF/test=0.49/0.49
+[Fold 27/45] smote    | XGBoost  | thr=0.218 | F1=0.670 | AUC=0.813 | PR-AUC=0.663 | Brier=0.177 | FN=11 | pos-rate OOF/test=0.57/0.56
+[Fold 27/45] smote    | RF       | thr=0.389 | F1=0.670 | AUC=0.823 | PR-AUC=0.664 | Brier=0.165 | FN=19 | pos-rate OOF/test=0.47/0.47
+[Fold 27/45] smote    | SVM      | thr=0.422 | F1=0.658 | AUC=0.807 | PR-AUC=0.663 | Brier=0.181 | FN=17 | pos-rate OOF/test=0.51/0.51
+[Fold 27/45] smote    | LR       | thr=0.481 | F1=0.667 | AUC=0.813 | PR-AUC=0.679 | Brier=0.182 | FN=22 | pos-rate OOF/test=0.42/0.44
+[Fold 27/45] wgan_gp  | LightGBM | thr=0.329 | F1=0.638 | AUC=0.801 | PR-AUC=0.644 | Brier=0.174 | FN=22 | pos-rate OOF/test=0.46/0.47
+[Fold 27/45] wgan_gp  | XGBoost  | thr=0.379 | F1=0.642 | AUC=0.799 | PR-AUC=0.647 | Brier=0.172 | FN=28 | pos-rate OOF/test=0.41/0.39
+[Fold 27/45] wgan_gp  | RF       | thr=0.357 | F1=0.657 | AUC=0.813 | PR-AUC=0.639 | Brier=0.169 | FN=24 | pos-rate OOF/test=0.45/0.43
+[Fold 27/45] wgan_gp  | SVM      | thr=0.344 | F1=0.634 | AUC=0.825 | PR-AUC=0.653 | Brier=0.170 | FN=31 | pos-rate OOF/test=0.39/0.37
+[Fold 27/45] wgan_gp  | LR       | thr=0.436 | F1=0.650 | AUC=0.814 | PR-AUC=0.693 | Brier=0.175 | FN=24 | pos-rate OOF/test=0.43/0.43
+[Fold 27/45] done in 5.3 min
+[Fold 28/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.679, 0.674, 0.66, 0.66])
+[Fold 28/45] none     | LightGBM | thr=0.321 | F1=0.705 | AUC=0.830 | PR-AUC=0.692 | Brier=0.163 | FN=17 | pos-rate OOF/test=0.46/0.46
+[Fold 28/45] none     | XGBoost  | thr=0.354 | F1=0.677 | AUC=0.828 | PR-AUC=0.703 | Brier=0.160 | FN=23 | pos-rate OOF/test=0.43/0.42
+[Fold 28/45] none     | RF       | thr=0.352 | F1=0.681 | AUC=0.839 | PR-AUC=0.702 | Brier=0.157 | FN=25 | pos-rate OOF/test=0.46/0.39
+[Fold 28/45] none     | SVM      | thr=0.233 | F1=0.701 | AUC=0.841 | PR-AUC=0.703 | Brier=0.154 | FN=9 | pos-rate OOF/test=0.56/0.55
+[Fold 28/45] none     | LR       | thr=0.309 | F1=0.696 | AUC=0.853 | PR-AUC=0.759 | Brier=0.148 | FN=18 | pos-rate OOF/test=0.44/0.46
+[Fold 28/45] smote    | LightGBM | thr=0.385 | F1=0.704 | AUC=0.818 | PR-AUC=0.695 | Brier=0.165 | FN=14 | pos-rate OOF/test=0.51/0.49
+[Fold 28/45] smote    | XGBoost  | thr=0.485 | F1=0.673 | AUC=0.818 | PR-AUC=0.677 | Brier=0.169 | FN=22 | pos-rate OOF/test=0.44/0.44
+[Fold 28/45] smote    | RF       | thr=0.373 | F1=0.720 | AUC=0.826 | PR-AUC=0.691 | Brier=0.162 | FN=13 | pos-rate OOF/test=0.53/0.48
+[Fold 28/45] smote    | SVM      | thr=0.377 | F1=0.691 | AUC=0.826 | PR-AUC=0.684 | Brier=0.164 | FN=15 | pos-rate OOF/test=0.52/0.50
+[Fold 28/45] smote    | LR       | thr=0.452 | F1=0.712 | AUC=0.852 | PR-AUC=0.757 | Brier=0.172 | FN=12 | pos-rate OOF/test=0.50/0.50
+[Fold 28/45] wgan_gp  | LightGBM | thr=0.389 | F1=0.696 | AUC=0.834 | PR-AUC=0.713 | Brier=0.165 | FN=19 | pos-rate OOF/test=0.45/0.45
+[Fold 28/45] wgan_gp  | XGBoost  | thr=0.374 | F1=0.690 | AUC=0.827 | PR-AUC=0.688 | Brier=0.162 | FN=21 | pos-rate OOF/test=0.45/0.43
+[Fold 28/45] wgan_gp  | RF       | thr=0.331 | F1=0.699 | AUC=0.839 | PR-AUC=0.703 | Brier=0.157 | FN=18 | pos-rate OOF/test=0.48/0.45
+[Fold 28/45] wgan_gp  | SVM      | thr=0.264 | F1=0.705 | AUC=0.844 | PR-AUC=0.691 | Brier=0.160 | FN=16 | pos-rate OOF/test=0.47/0.47
+[Fold 28/45] wgan_gp  | LR       | thr=0.436 | F1=0.684 | AUC=0.853 | PR-AUC=0.762 | Brier=0.150 | FN=23 | pos-rate OOF/test=0.40/0.41
+[Fold 28/45] done in 5.3 min
+[Fold 29/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.666, 0.655, 0.66, 0.659])
+[Fold 29/45] none     | LightGBM | thr=0.297 | F1=0.658 | AUC=0.837 | PR-AUC=0.693 | Brier=0.157 | FN=13 | pos-rate OOF/test=0.46/0.55
+[Fold 29/45] none     | XGBoost  | thr=0.282 | F1=0.667 | AUC=0.839 | PR-AUC=0.738 | Brier=0.156 | FN=11 | pos-rate OOF/test=0.47/0.57
+[Fold 29/45] none     | RF       | thr=0.295 | F1=0.672 | AUC=0.846 | PR-AUC=0.709 | Brier=0.153 | FN=10 | pos-rate OOF/test=0.51/0.57
+[Fold 29/45] none     | SVM      | thr=0.324 | F1=0.643 | AUC=0.819 | PR-AUC=0.717 | Brier=0.163 | FN=25 | pos-rate OOF/test=0.45/0.43
+[Fold 29/45] none     | LR       | thr=0.386 | F1=0.685 | AUC=0.831 | PR-AUC=0.695 | Brier=0.158 | FN=27 | pos-rate OOF/test=0.37/0.36
+[Fold 29/45] smote    | LightGBM | thr=0.284 | F1=0.639 | AUC=0.832 | PR-AUC=0.692 | Brier=0.182 | FN=13 | pos-rate OOF/test=0.50/0.58
+[Fold 29/45] smote    | XGBoost  | thr=0.361 | F1=0.658 | AUC=0.836 | PR-AUC=0.700 | Brier=0.176 | FN=13 | pos-rate OOF/test=0.47/0.55
+[Fold 29/45] smote    | RF       | thr=0.436 | F1=0.684 | AUC=0.850 | PR-AUC=0.721 | Brier=0.164 | FN=12 | pos-rate OOF/test=0.46/0.53
+[Fold 29/45] smote    | SVM      | thr=0.464 | F1=0.685 | AUC=0.834 | PR-AUC=0.751 | Brier=0.173 | FN=15 | pos-rate OOF/test=0.49/0.50
+[Fold 29/45] smote    | LR       | thr=0.472 | F1=0.680 | AUC=0.832 | PR-AUC=0.702 | Brier=0.171 | FN=19 | pos-rate OOF/test=0.43/0.46
+[Fold 29/45] wgan_gp  | LightGBM | thr=0.295 | F1=0.694 | AUC=0.841 | PR-AUC=0.697 | Brier=0.162 | FN=13 | pos-rate OOF/test=0.45/0.51
+[Fold 29/45] wgan_gp  | XGBoost  | thr=0.235 | F1=0.667 | AUC=0.838 | PR-AUC=0.718 | Brier=0.165 | FN=12 | pos-rate OOF/test=0.48/0.55
+[Fold 29/45] wgan_gp  | RF       | thr=0.369 | F1=0.688 | AUC=0.851 | PR-AUC=0.737 | Brier=0.150 | FN=14 | pos-rate OOF/test=0.44/0.50
+[Fold 29/45] wgan_gp  | SVM      | thr=0.273 | F1=0.690 | AUC=0.848 | PR-AUC=0.740 | Brier=0.149 | FN=11 | pos-rate OOF/test=0.49/0.54
+[Fold 29/45] wgan_gp  | LR       | thr=0.413 | F1=0.683 | AUC=0.817 | PR-AUC=0.655 | Brier=0.172 | FN=19 | pos-rate OOF/test=0.46/0.45
+[Fold 29/45] done in 5.6 min
+[Fold 30/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.65, 0.635, 0.646, 0.649])
+[Fold 30/45] none     | LightGBM | thr=0.376 | F1=0.645 | AUC=0.817 | PR-AUC=0.679 | Brier=0.170 | FN=29 | pos-rate OOF/test=0.38/0.38
+[Fold 30/45] none     | XGBoost  | thr=0.491 | F1=0.642 | AUC=0.840 | PR-AUC=0.714 | Brier=0.155 | FN=36 | pos-rate OOF/test=0.33/0.30
+[Fold 30/45] none     | RF       | thr=0.287 | F1=0.667 | AUC=0.826 | PR-AUC=0.717 | Brier=0.160 | FN=13 | pos-rate OOF/test=0.52/0.54
+[Fold 30/45] none     | SVM      | thr=0.276 | F1=0.630 | AUC=0.805 | PR-AUC=0.698 | Brier=0.168 | FN=21 | pos-rate OOF/test=0.51/0.50
+[Fold 30/45] none     | LR       | thr=0.268 | F1=0.633 | AUC=0.808 | PR-AUC=0.691 | Brier=0.166 | FN=21 | pos-rate OOF/test=0.51/0.49
+[Fold 30/45] smote    | LightGBM | thr=0.370 | F1=0.667 | AUC=0.822 | PR-AUC=0.667 | Brier=0.169 | FN=23 | pos-rate OOF/test=0.45/0.43
+[Fold 30/45] smote    | XGBoost  | thr=0.467 | F1=0.643 | AUC=0.817 | PR-AUC=0.690 | Brier=0.169 | FN=26 | pos-rate OOF/test=0.47/0.42
+[Fold 30/45] smote    | RF       | thr=0.397 | F1=0.673 | AUC=0.832 | PR-AUC=0.711 | Brier=0.161 | FN=18 | pos-rate OOF/test=0.50/0.48
+[Fold 30/45] smote    | SVM      | thr=0.392 | F1=0.632 | AUC=0.798 | PR-AUC=0.699 | Brier=0.185 | FN=17 | pos-rate OOF/test=0.54/0.54
+[Fold 30/45] smote    | LR       | thr=0.371 | F1=0.636 | AUC=0.806 | PR-AUC=0.689 | Brier=0.175 | FN=19 | pos-rate OOF/test=0.53/0.51
+[Fold 30/45] wgan_gp  | LightGBM | thr=0.426 | F1=0.640 | AUC=0.810 | PR-AUC=0.640 | Brier=0.177 | FN=34 | pos-rate OOF/test=0.37/0.32
+[Fold 30/45] wgan_gp  | XGBoost  | thr=0.414 | F1=0.663 | AUC=0.835 | PR-AUC=0.705 | Brier=0.158 | FN=30 | pos-rate OOF/test=0.39/0.35
+[Fold 30/45] wgan_gp  | RF       | thr=0.366 | F1=0.660 | AUC=0.822 | PR-AUC=0.704 | Brier=0.162 | FN=23 | pos-rate OOF/test=0.46/0.43
+[Fold 30/45] wgan_gp  | SVM      | thr=0.325 | F1=0.640 | AUC=0.808 | PR-AUC=0.692 | Brier=0.171 | FN=32 | pos-rate OOF/test=0.39/0.35
+[Fold 30/45] wgan_gp  | LR       | thr=0.322 | F1=0.638 | AUC=0.801 | PR-AUC=0.682 | Brier=0.177 | FN=23 | pos-rate OOF/test=0.49/0.46
+[Fold 30/45] done in 5.4 min
+[Fold 31/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.662, 0.654, 0.631, 0.649])
+[Fold 31/45] none     | LightGBM | thr=0.150 | F1=0.689 | AUC=0.820 | PR-AUC=0.644 | Brier=0.171 | FN=8 | pos-rate OOF/test=0.57/0.58
+[Fold 31/45] none     | XGBoost  | thr=0.383 | F1=0.660 | AUC=0.825 | PR-AUC=0.684 | Brier=0.168 | FN=22 | pos-rate OOF/test=0.41/0.45
+[Fold 31/45] none     | RF       | thr=0.300 | F1=0.693 | AUC=0.835 | PR-AUC=0.706 | Brier=0.158 | FN=10 | pos-rate OOF/test=0.51/0.55
+[Fold 31/45] none     | SVM      | thr=0.310 | F1=0.643 | AUC=0.816 | PR-AUC=0.704 | Brier=0.163 | FN=19 | pos-rate OOF/test=0.46/0.51
+[Fold 31/45] none     | LR       | thr=0.305 | F1=0.643 | AUC=0.819 | PR-AUC=0.713 | Brier=0.162 | FN=17 | pos-rate OOF/test=0.45/0.54
+[Fold 31/45] smote    | LightGBM | thr=0.241 | F1=0.681 | AUC=0.825 | PR-AUC=0.692 | Brier=0.174 | FN=11 | pos-rate OOF/test=0.53/0.55
+[Fold 31/45] smote    | XGBoost  | thr=0.121 | F1=0.664 | AUC=0.814 | PR-AUC=0.672 | Brier=0.189 | FN=8 | pos-rate OOF/test=0.59/0.61
+[Fold 31/45] smote    | RF       | thr=0.387 | F1=0.687 | AUC=0.840 | PR-AUC=0.718 | Brier=0.163 | FN=11 | pos-rate OOF/test=0.50/0.55
+[Fold 31/45] smote    | SVM      | thr=0.426 | F1=0.652 | AUC=0.796 | PR-AUC=0.660 | Brier=0.185 | FN=15 | pos-rate OOF/test=0.46/0.55
+[Fold 31/45] smote    | LR       | thr=0.496 | F1=0.648 | AUC=0.816 | PR-AUC=0.713 | Brier=0.186 | FN=20 | pos-rate OOF/test=0.40/0.49
+[Fold 31/45] wgan_gp  | LightGBM | thr=0.261 | F1=0.679 | AUC=0.834 | PR-AUC=0.703 | Brier=0.164 | FN=17 | pos-rate OOF/test=0.48/0.49
+[Fold 31/45] wgan_gp  | XGBoost  | thr=0.072 | F1=0.651 | AUC=0.819 | PR-AUC=0.681 | Brier=0.179 | FN=5 | pos-rate OOF/test=0.62/0.67
+[Fold 31/45] wgan_gp  | RF       | thr=0.390 | F1=0.696 | AUC=0.833 | PR-AUC=0.713 | Brier=0.158 | FN=18 | pos-rate OOF/test=0.43/0.46
+[Fold 31/45] wgan_gp  | SVM      | thr=0.293 | F1=0.664 | AUC=0.817 | PR-AUC=0.711 | Brier=0.165 | FN=17 | pos-rate OOF/test=0.46/0.51
+[Fold 31/45] wgan_gp  | LR       | thr=0.362 | F1=0.652 | AUC=0.824 | PR-AUC=0.730 | Brier=0.175 | FN=17 | pos-rate OOF/test=0.46/0.52
+[Fold 31/45] done in 5.3 min
+[Fold 32/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.687, 0.684, 0.658, 0.703])
+[Fold 32/45] none     | LightGBM | thr=0.320 | F1=0.703 | AUC=0.852 | PR-AUC=0.727 | Brier=0.150 | FN=18 | pos-rate OOF/test=0.45/0.44
+[Fold 32/45] none     | XGBoost  | thr=0.305 | F1=0.716 | AUC=0.839 | PR-AUC=0.724 | Brier=0.154 | FN=16 | pos-rate OOF/test=0.46/0.45
+[Fold 32/45] none     | RF       | thr=0.434 | F1=0.663 | AUC=0.847 | PR-AUC=0.739 | Brier=0.150 | FN=32 | pos-rate OOF/test=0.38/0.32
+[Fold 32/45] none     | SVM      | thr=0.386 | F1=0.663 | AUC=0.822 | PR-AUC=0.719 | Brier=0.160 | FN=30 | pos-rate OOF/test=0.38/0.35
+[Fold 32/45] none     | LR       | thr=0.356 | F1=0.689 | AUC=0.848 | PR-AUC=0.741 | Brier=0.153 | FN=26 | pos-rate OOF/test=0.39/0.37
+[Fold 32/45] smote    | LightGBM | thr=0.125 | F1=0.690 | AUC=0.826 | PR-AUC=0.701 | Brier=0.176 | FN=9 | pos-rate OOF/test=0.57/0.56
+[Fold 32/45] smote    | XGBoost  | thr=0.336 | F1=0.704 | AUC=0.837 | PR-AUC=0.717 | Brier=0.159 | FN=14 | pos-rate OOF/test=0.50/0.48
+[Fold 32/45] smote    | RF       | thr=0.490 | F1=0.685 | AUC=0.847 | PR-AUC=0.740 | Brier=0.151 | FN=27 | pos-rate OOF/test=0.39/0.36
+[Fold 32/45] smote    | SVM      | thr=0.529 | F1=0.622 | AUC=0.828 | PR-AUC=0.729 | Brier=0.169 | FN=29 | pos-rate OOF/test=0.43/0.41
+[Fold 32/45] smote    | LR       | thr=0.488 | F1=0.674 | AUC=0.845 | PR-AUC=0.745 | Brier=0.156 | FN=27 | pos-rate OOF/test=0.41/0.37
+[Fold 32/45] wgan_gp  | LightGBM | thr=0.376 | F1=0.710 | AUC=0.835 | PR-AUC=0.694 | Brier=0.172 | FN=24 | pos-rate OOF/test=0.39/0.37
+[Fold 32/45] wgan_gp  | XGBoost  | thr=0.258 | F1=0.690 | AUC=0.834 | PR-AUC=0.708 | Brier=0.159 | FN=19 | pos-rate OOF/test=0.49/0.45
+[Fold 32/45] wgan_gp  | RF       | thr=0.425 | F1=0.703 | AUC=0.847 | PR-AUC=0.739 | Brier=0.149 | FN=25 | pos-rate OOF/test=0.41/0.36
+[Fold 32/45] wgan_gp  | SVM      | thr=0.281 | F1=0.697 | AUC=0.846 | PR-AUC=0.724 | Brier=0.151 | FN=21 | pos-rate OOF/test=0.48/0.41
+[Fold 32/45] wgan_gp  | LR       | thr=0.490 | F1=0.686 | AUC=0.848 | PR-AUC=0.743 | Brier=0.153 | FN=29 | pos-rate OOF/test=0.37/0.34
+[Fold 32/45] done in 5.2 min
+[Fold 33/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.66, 0.67, 0.675, 0.689])
+[Fold 33/45] none     | LightGBM | thr=0.305 | F1=0.693 | AUC=0.831 | PR-AUC=0.680 | Brier=0.165 | FN=20 | pos-rate OOF/test=0.45/0.43
+[Fold 33/45] none     | XGBoost  | thr=0.411 | F1=0.684 | AUC=0.833 | PR-AUC=0.671 | Brier=0.160 | FN=25 | pos-rate OOF/test=0.37/0.38
+[Fold 33/45] none     | RF       | thr=0.399 | F1=0.684 | AUC=0.846 | PR-AUC=0.689 | Brier=0.155 | FN=25 | pos-rate OOF/test=0.40/0.38
+[Fold 33/45] none     | SVM      | thr=0.293 | F1=0.703 | AUC=0.843 | PR-AUC=0.729 | Brier=0.152 | FN=18 | pos-rate OOF/test=0.50/0.44
+[Fold 33/45] none     | LR       | thr=0.378 | F1=0.685 | AUC=0.843 | PR-AUC=0.706 | Brier=0.153 | FN=27 | pos-rate OOF/test=0.39/0.36
+[Fold 33/45] smote    | LightGBM | thr=0.389 | F1=0.686 | AUC=0.827 | PR-AUC=0.683 | Brier=0.168 | FN=18 | pos-rate OOF/test=0.45/0.46
+[Fold 33/45] smote    | XGBoost  | thr=0.389 | F1=0.664 | AUC=0.834 | PR-AUC=0.666 | Brier=0.165 | FN=16 | pos-rate OOF/test=0.48/0.51
+[Fold 33/45] smote    | RF       | thr=0.444 | F1=0.690 | AUC=0.833 | PR-AUC=0.682 | Brier=0.162 | FN=20 | pos-rate OOF/test=0.44/0.43
+[Fold 33/45] smote    | SVM      | thr=0.462 | F1=0.667 | AUC=0.820 | PR-AUC=0.707 | Brier=0.171 | FN=21 | pos-rate OOF/test=0.50/0.45
+[Fold 33/45] smote    | LR       | thr=0.473 | F1=0.690 | AUC=0.835 | PR-AUC=0.689 | Brier=0.176 | FN=21 | pos-rate OOF/test=0.46/0.42
+[Fold 33/45] wgan_gp  | LightGBM | thr=0.342 | F1=0.673 | AUC=0.831 | PR-AUC=0.686 | Brier=0.163 | FN=23 | pos-rate OOF/test=0.43/0.42
+[Fold 33/45] wgan_gp  | XGBoost  | thr=0.488 | F1=0.602 | AUC=0.803 | PR-AUC=0.665 | Brier=0.179 | FN=39 | pos-rate OOF/test=0.34/0.30
+[Fold 33/45] wgan_gp  | RF       | thr=0.403 | F1=0.681 | AUC=0.831 | PR-AUC=0.655 | Brier=0.162 | FN=25 | pos-rate OOF/test=0.41/0.39
+[Fold 33/45] wgan_gp  | SVM      | thr=0.244 | F1=0.679 | AUC=0.831 | PR-AUC=0.687 | Brier=0.163 | FN=17 | pos-rate OOF/test=0.52/0.48
+[Fold 33/45] wgan_gp  | LR       | thr=0.439 | F1=0.691 | AUC=0.837 | PR-AUC=0.694 | Brier=0.162 | FN=22 | pos-rate OOF/test=0.42/0.41
+[Fold 33/45] done in 5.6 min
+[Fold 34/45] WGAN-GP config -> lr0.0002_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.615, 0.635, 0.66, 0.635])
+[Fold 34/45] none     | LightGBM | thr=0.214 | F1=0.690 | AUC=0.851 | PR-AUC=0.738 | Brier=0.150 | FN=11 | pos-rate OOF/test=0.57/0.54
+[Fold 34/45] none     | XGBoost  | thr=0.282 | F1=0.709 | AUC=0.864 | PR-AUC=0.734 | Brier=0.150 | FN=12 | pos-rate OOF/test=0.52/0.51
+[Fold 34/45] none     | RF       | thr=0.374 | F1=0.754 | AUC=0.869 | PR-AUC=0.742 | Brier=0.146 | FN=21 | pos-rate OOF/test=0.41/0.36
+[Fold 34/45] none     | SVM      | thr=0.349 | F1=0.682 | AUC=0.861 | PR-AUC=0.759 | Brier=0.151 | FN=29 | pos-rate OOF/test=0.41/0.35
+[Fold 34/45] none     | LR       | thr=0.359 | F1=0.696 | AUC=0.858 | PR-AUC=0.759 | Brier=0.150 | FN=27 | pos-rate OOF/test=0.39/0.36
+[Fold 34/45] smote    | LightGBM | thr=0.255 | F1=0.689 | AUC=0.859 | PR-AUC=0.722 | Brier=0.150 | FN=7 | pos-rate OOF/test=0.61/0.59
+[Fold 34/45] smote    | XGBoost  | thr=0.335 | F1=0.712 | AUC=0.868 | PR-AUC=0.746 | Brier=0.145 | FN=7 | pos-rate OOF/test=0.54/0.56
+[Fold 34/45] smote    | RF       | thr=0.368 | F1=0.730 | AUC=0.870 | PR-AUC=0.735 | Brier=0.146 | FN=9 | pos-rate OOF/test=0.53/0.52
+[Fold 34/45] smote    | SVM      | thr=0.527 | F1=0.691 | AUC=0.854 | PR-AUC=0.747 | Brier=0.156 | FN=25 | pos-rate OOF/test=0.44/0.38
+[Fold 34/45] smote    | LR       | thr=0.515 | F1=0.685 | AUC=0.858 | PR-AUC=0.754 | Brier=0.153 | FN=29 | pos-rate OOF/test=0.37/0.34
+[Fold 34/45] wgan_gp  | LightGBM | thr=0.297 | F1=0.716 | AUC=0.853 | PR-AUC=0.733 | Brier=0.149 | FN=12 | pos-rate OOF/test=0.57/0.50
+[Fold 34/45] wgan_gp  | XGBoost  | thr=0.396 | F1=0.707 | AUC=0.859 | PR-AUC=0.727 | Brier=0.149 | FN=20 | pos-rate OOF/test=0.46/0.42
+[Fold 34/45] wgan_gp  | RF       | thr=0.439 | F1=0.714 | AUC=0.865 | PR-AUC=0.759 | Brier=0.145 | FN=24 | pos-rate OOF/test=0.43/0.37
+[Fold 34/45] wgan_gp  | SVM      | thr=0.466 | F1=0.688 | AUC=0.847 | PR-AUC=0.760 | Brier=0.149 | FN=26 | pos-rate OOF/test=0.45/0.38
+[Fold 34/45] wgan_gp  | LR       | thr=0.377 | F1=0.677 | AUC=0.835 | PR-AUC=0.742 | Brier=0.154 | FN=24 | pos-rate OOF/test=0.47/0.41
+[Fold 34/45] done in 5.3 min
+[Fold 35/45] WGAN-GP config -> lr0.0002_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.635, 0.64, 0.65, 0.628])
+[Fold 35/45] none     | LightGBM | thr=0.248 | F1=0.647 | AUC=0.803 | PR-AUC=0.684 | Brier=0.167 | FN=13 | pos-rate OOF/test=0.52/0.57
+[Fold 35/45] none     | XGBoost  | thr=0.350 | F1=0.660 | AUC=0.809 | PR-AUC=0.700 | Brier=0.167 | FN=18 | pos-rate OOF/test=0.48/0.49
+[Fold 35/45] none     | RF       | thr=0.351 | F1=0.639 | AUC=0.800 | PR-AUC=0.681 | Brier=0.171 | FN=19 | pos-rate OOF/test=0.46/0.51
+[Fold 35/45] none     | SVM      | thr=0.312 | F1=0.648 | AUC=0.782 | PR-AUC=0.692 | Brier=0.174 | FN=21 | pos-rate OOF/test=0.46/0.47
+[Fold 35/45] none     | LR       | thr=0.277 | F1=0.639 | AUC=0.813 | PR-AUC=0.699 | Brier=0.160 | FN=19 | pos-rate OOF/test=0.49/0.51
+[Fold 35/45] smote    | LightGBM | thr=0.411 | F1=0.632 | AUC=0.798 | PR-AUC=0.689 | Brier=0.188 | FN=17 | pos-rate OOF/test=0.47/0.54
+[Fold 35/45] smote    | XGBoost  | thr=0.470 | F1=0.626 | AUC=0.798 | PR-AUC=0.683 | Brier=0.196 | FN=17 | pos-rate OOF/test=0.47/0.55
+[Fold 35/45] smote    | RF       | thr=0.482 | F1=0.670 | AUC=0.803 | PR-AUC=0.665 | Brier=0.183 | FN=18 | pos-rate OOF/test=0.42/0.48
+[Fold 35/45] smote    | SVM      | thr=0.342 | F1=0.614 | AUC=0.793 | PR-AUC=0.719 | Brier=0.198 | FN=12 | pos-rate OOF/test=0.60/0.63
+[Fold 35/45] smote    | LR       | thr=0.454 | F1=0.657 | AUC=0.817 | PR-AUC=0.703 | Brier=0.178 | FN=21 | pos-rate OOF/test=0.47/0.46
+[Fold 35/45] wgan_gp  | LightGBM | thr=0.431 | F1=0.650 | AUC=0.794 | PR-AUC=0.665 | Brier=0.175 | FN=25 | pos-rate OOF/test=0.44/0.42
+[Fold 35/45] wgan_gp  | XGBoost  | thr=0.439 | F1=0.663 | AUC=0.796 | PR-AUC=0.661 | Brier=0.177 | FN=21 | pos-rate OOF/test=0.48/0.45
+[Fold 35/45] wgan_gp  | RF       | thr=0.468 | F1=0.670 | AUC=0.807 | PR-AUC=0.675 | Brier=0.169 | FN=24 | pos-rate OOF/test=0.42/0.41
+[Fold 35/45] wgan_gp  | SVM      | thr=0.405 | F1=0.634 | AUC=0.792 | PR-AUC=0.704 | Brier=0.179 | FN=24 | pos-rate OOF/test=0.53/0.45
+[Fold 35/45] wgan_gp  | LR       | thr=0.569 | F1=0.655 | AUC=0.801 | PR-AUC=0.671 | Brier=0.179 | FN=32 | pos-rate OOF/test=0.33/0.33
+[Fold 35/45] done in 5.6 min
+[Fold 36/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.672, 0.656, 0.647, 0.693])
+[Fold 36/45] none     | LightGBM | thr=0.377 | F1=0.667 | AUC=0.843 | PR-AUC=0.704 | Brier=0.157 | FN=24 | pos-rate OOF/test=0.42/0.41
+[Fold 36/45] none     | XGBoost  | thr=0.295 | F1=0.660 | AUC=0.827 | PR-AUC=0.725 | Brier=0.168 | FN=22 | pos-rate OOF/test=0.47/0.45
+[Fold 36/45] none     | RF       | thr=0.365 | F1=0.629 | AUC=0.827 | PR-AUC=0.688 | Brier=0.161 | FN=27 | pos-rate OOF/test=0.43/0.42
+[Fold 36/45] none     | SVM      | thr=0.292 | F1=0.652 | AUC=0.839 | PR-AUC=0.706 | Brier=0.156 | FN=17 | pos-rate OOF/test=0.49/0.52
+[Fold 36/45] none     | LR       | thr=0.318 | F1=0.657 | AUC=0.827 | PR-AUC=0.721 | Brier=0.160 | FN=21 | pos-rate OOF/test=0.44/0.46
+[Fold 36/45] smote    | LightGBM | thr=0.554 | F1=0.629 | AUC=0.823 | PR-AUC=0.683 | Brier=0.169 | FN=34 | pos-rate OOF/test=0.35/0.34
+[Fold 36/45] smote    | XGBoost  | thr=0.566 | F1=0.611 | AUC=0.814 | PR-AUC=0.682 | Brier=0.181 | FN=34 | pos-rate OOF/test=0.37/0.36
+[Fold 36/45] smote    | RF       | thr=0.430 | F1=0.690 | AUC=0.818 | PR-AUC=0.655 | Brier=0.168 | FN=19 | pos-rate OOF/test=0.44/0.45
+[Fold 36/45] smote    | SVM      | thr=0.415 | F1=0.676 | AUC=0.829 | PR-AUC=0.682 | Brier=0.171 | FN=13 | pos-rate OOF/test=0.54/0.53
+[Fold 36/45] smote    | LR       | thr=0.444 | F1=0.664 | AUC=0.828 | PR-AUC=0.720 | Brier=0.172 | FN=19 | pos-rate OOF/test=0.45/0.48
+[Fold 36/45] wgan_gp  | LightGBM | thr=0.347 | F1=0.693 | AUC=0.835 | PR-AUC=0.689 | Brier=0.161 | FN=18 | pos-rate OOF/test=0.44/0.45
+[Fold 36/45] wgan_gp  | XGBoost  | thr=0.254 | F1=0.676 | AUC=0.820 | PR-AUC=0.667 | Brier=0.172 | FN=16 | pos-rate OOF/test=0.50/0.50
+[Fold 36/45] wgan_gp  | RF       | thr=0.401 | F1=0.694 | AUC=0.833 | PR-AUC=0.671 | Brier=0.159 | FN=21 | pos-rate OOF/test=0.40/0.42
+[Fold 36/45] wgan_gp  | SVM      | thr=0.252 | F1=0.667 | AUC=0.829 | PR-AUC=0.674 | Brier=0.165 | FN=17 | pos-rate OOF/test=0.51/0.50
+[Fold 36/45] wgan_gp  | LR       | thr=0.397 | F1=0.657 | AUC=0.832 | PR-AUC=0.723 | Brier=0.170 | FN=20 | pos-rate OOF/test=0.46/0.47
+[Fold 36/45] done in 5.5 min
+[Fold 37/45] WGAN-GP config -> lr0.0002_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.73, 0.704, 0.738, 0.726])
+[Fold 37/45] none     | LightGBM | thr=0.325 | F1=0.653 | AUC=0.809 | PR-AUC=0.665 | Brier=0.170 | FN=24 | pos-rate OOF/test=0.44/0.44
+[Fold 37/45] none     | XGBoost  | thr=0.358 | F1=0.663 | AUC=0.811 | PR-AUC=0.646 | Brier=0.171 | FN=25 | pos-rate OOF/test=0.43/0.41
+[Fold 37/45] none     | RF       | thr=0.310 | F1=0.679 | AUC=0.814 | PR-AUC=0.640 | Brier=0.167 | FN=17 | pos-rate OOF/test=0.50/0.49
+[Fold 37/45] none     | SVM      | thr=0.266 | F1=0.661 | AUC=0.818 | PR-AUC=0.688 | Brier=0.165 | FN=17 | pos-rate OOF/test=0.51/0.51
+[Fold 37/45] none     | LR       | thr=0.258 | F1=0.658 | AUC=0.823 | PR-AUC=0.681 | Brier=0.162 | FN=15 | pos-rate OOF/test=0.53/0.54
+[Fold 37/45] smote    | LightGBM | thr=0.460 | F1=0.638 | AUC=0.803 | PR-AUC=0.622 | Brier=0.186 | FN=30 | pos-rate OOF/test=0.41/0.38
+[Fold 37/45] smote    | XGBoost  | thr=0.513 | F1=0.660 | AUC=0.812 | PR-AUC=0.642 | Brier=0.175 | FN=28 | pos-rate OOF/test=0.42/0.38
+[Fold 37/45] smote    | RF       | thr=0.404 | F1=0.688 | AUC=0.812 | PR-AUC=0.615 | Brier=0.172 | FN=16 | pos-rate OOF/test=0.48/0.49
+[Fold 37/45] smote    | SVM      | thr=0.505 | F1=0.670 | AUC=0.816 | PR-AUC=0.698 | Brier=0.174 | FN=22 | pos-rate OOF/test=0.46/0.44
+[Fold 37/45] smote    | LR       | thr=0.494 | F1=0.653 | AUC=0.815 | PR-AUC=0.669 | Brier=0.181 | FN=26 | pos-rate OOF/test=0.41/0.41
+[Fold 37/45] wgan_gp  | LightGBM | thr=0.486 | F1=0.627 | AUC=0.793 | PR-AUC=0.619 | Brier=0.181 | FN=32 | pos-rate OOF/test=0.37/0.37
+[Fold 37/45] wgan_gp  | XGBoost  | thr=0.417 | F1=0.636 | AUC=0.812 | PR-AUC=0.651 | Brier=0.175 | FN=27 | pos-rate OOF/test=0.44/0.42
+[Fold 37/45] wgan_gp  | RF       | thr=0.351 | F1=0.676 | AUC=0.819 | PR-AUC=0.631 | Brier=0.169 | FN=14 | pos-rate OOF/test=0.49/0.53
+[Fold 37/45] wgan_gp  | SVM      | thr=0.444 | F1=0.664 | AUC=0.817 | PR-AUC=0.697 | Brier=0.173 | FN=20 | pos-rate OOF/test=0.47/0.47
+[Fold 37/45] wgan_gp  | LR       | thr=0.412 | F1=0.648 | AUC=0.812 | PR-AUC=0.671 | Brier=0.174 | FN=21 | pos-rate OOF/test=0.47/0.48
+[Fold 37/45] done in 5.3 min
+[Fold 38/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.583, 0.626, 0.613, 0.596])
+[Fold 38/45] none     | LightGBM | thr=0.402 | F1=0.721 | AUC=0.854 | PR-AUC=0.753 | Brier=0.156 | FN=23 | pos-rate OOF/test=0.38/0.37
+[Fold 38/45] none     | XGBoost  | thr=0.343 | F1=0.697 | AUC=0.855 | PR-AUC=0.778 | Brier=0.163 | FN=13 | pos-rate OOF/test=0.49/0.50
+[Fold 38/45] none     | RF       | thr=0.352 | F1=0.721 | AUC=0.860 | PR-AUC=0.741 | Brier=0.144 | FN=14 | pos-rate OOF/test=0.48/0.46
+[Fold 38/45] none     | SVM      | thr=0.243 | F1=0.686 | AUC=0.860 | PR-AUC=0.768 | Brier=0.144 | FN=7 | pos-rate OOF/test=0.56/0.59
+[Fold 38/45] none     | LR       | thr=0.301 | F1=0.699 | AUC=0.853 | PR-AUC=0.770 | Brier=0.142 | FN=17 | pos-rate OOF/test=0.46/0.46
+[Fold 38/45] smote    | LightGBM | thr=0.480 | F1=0.715 | AUC=0.853 | PR-AUC=0.735 | Brier=0.164 | FN=20 | pos-rate OOF/test=0.44/0.41
+[Fold 38/45] smote    | XGBoost  | thr=0.254 | F1=0.702 | AUC=0.838 | PR-AUC=0.719 | Brier=0.160 | FN=9 | pos-rate OOF/test=0.53/0.54
+[Fold 38/45] smote    | RF       | thr=0.435 | F1=0.720 | AUC=0.859 | PR-AUC=0.771 | Brier=0.152 | FN=13 | pos-rate OOF/test=0.47/0.48
+[Fold 38/45] smote    | SVM      | thr=0.381 | F1=0.687 | AUC=0.850 | PR-AUC=0.763 | Brier=0.159 | FN=9 | pos-rate OOF/test=0.56/0.56
+[Fold 38/45] smote    | LR       | thr=0.503 | F1=0.702 | AUC=0.852 | PR-AUC=0.769 | Brier=0.151 | FN=23 | pos-rate OOF/test=0.42/0.39
+[Fold 38/45] wgan_gp  | LightGBM | thr=0.394 | F1=0.721 | AUC=0.845 | PR-AUC=0.725 | Brier=0.152 | FN=18 | pos-rate OOF/test=0.41/0.42
+[Fold 38/45] wgan_gp  | XGBoost  | thr=0.355 | F1=0.734 | AUC=0.853 | PR-AUC=0.738 | Brier=0.147 | FN=13 | pos-rate OOF/test=0.45/0.46
+[Fold 38/45] wgan_gp  | RF       | thr=0.353 | F1=0.726 | AUC=0.861 | PR-AUC=0.755 | Brier=0.146 | FN=12 | pos-rate OOF/test=0.50/0.48
+[Fold 38/45] wgan_gp  | SVM      | thr=0.259 | F1=0.691 | AUC=0.849 | PR-AUC=0.746 | Brier=0.149 | FN=12 | pos-rate OOF/test=0.50/0.52
+[Fold 38/45] wgan_gp  | LR       | thr=0.395 | F1=0.698 | AUC=0.859 | PR-AUC=0.779 | Brier=0.145 | FN=15 | pos-rate OOF/test=0.45/0.48
+[Fold 38/45] done in 5.5 min
+[Fold 39/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.669, 0.667, 0.659, 0.657])
+[Fold 39/45] none     | LightGBM | thr=0.323 | F1=0.667 | AUC=0.811 | PR-AUC=0.665 | Brier=0.173 | FN=19 | pos-rate OOF/test=0.46/0.47
+[Fold 39/45] none     | XGBoost  | thr=0.274 | F1=0.679 | AUC=0.818 | PR-AUC=0.709 | Brier=0.165 | FN=14 | pos-rate OOF/test=0.49/0.52
+[Fold 39/45] none     | RF       | thr=0.361 | F1=0.647 | AUC=0.821 | PR-AUC=0.698 | Brier=0.162 | FN=22 | pos-rate OOF/test=0.43/0.46
+[Fold 39/45] none     | SVM      | thr=0.387 | F1=0.638 | AUC=0.808 | PR-AUC=0.680 | Brier=0.170 | FN=29 | pos-rate OOF/test=0.35/0.39
+[Fold 39/45] none     | LR       | thr=0.339 | F1=0.632 | AUC=0.811 | PR-AUC=0.697 | Brier=0.170 | FN=28 | pos-rate OOF/test=0.42/0.41
+[Fold 39/45] smote    | LightGBM | thr=0.402 | F1=0.628 | AUC=0.797 | PR-AUC=0.668 | Brier=0.182 | FN=24 | pos-rate OOF/test=0.45/0.46
+[Fold 39/45] smote    | XGBoost  | thr=0.423 | F1=0.651 | AUC=0.809 | PR-AUC=0.681 | Brier=0.180 | FN=19 | pos-rate OOF/test=0.46/0.49
+[Fold 39/45] smote    | RF       | thr=0.403 | F1=0.648 | AUC=0.797 | PR-AUC=0.643 | Brier=0.177 | FN=19 | pos-rate OOF/test=0.45/0.50
+[Fold 39/45] smote    | SVM      | thr=0.413 | F1=0.634 | AUC=0.794 | PR-AUC=0.653 | Brier=0.185 | FN=18 | pos-rate OOF/test=0.53/0.53
+[Fold 39/45] smote    | LR       | thr=0.481 | F1=0.643 | AUC=0.805 | PR-AUC=0.686 | Brier=0.183 | FN=25 | pos-rate OOF/test=0.43/0.43
+[Fold 39/45] wgan_gp  | LightGBM | thr=0.362 | F1=0.660 | AUC=0.801 | PR-AUC=0.612 | Brier=0.174 | FN=23 | pos-rate OOF/test=0.41/0.43
+[Fold 39/45] wgan_gp  | XGBoost  | thr=0.287 | F1=0.664 | AUC=0.806 | PR-AUC=0.687 | Brier=0.176 | FN=19 | pos-rate OOF/test=0.47/0.48
+[Fold 39/45] wgan_gp  | RF       | thr=0.375 | F1=0.654 | AUC=0.816 | PR-AUC=0.668 | Brier=0.165 | FN=21 | pos-rate OOF/test=0.43/0.46
+[Fold 39/45] wgan_gp  | SVM      | thr=0.313 | F1=0.670 | AUC=0.818 | PR-AUC=0.656 | Brier=0.170 | FN=24 | pos-rate OOF/test=0.41/0.41
+[Fold 39/45] wgan_gp  | LR       | thr=0.448 | F1=0.626 | AUC=0.798 | PR-AUC=0.665 | Brier=0.186 | FN=28 | pos-rate OOF/test=0.39/0.41
+[Fold 39/45] done in 5.3 min
+[Fold 40/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.678, 0.689, 0.665, 0.688])
+[Fold 40/45] none     | LightGBM | thr=0.326 | F1=0.655 | AUC=0.818 | PR-AUC=0.694 | Brier=0.169 | FN=18 | pos-rate OOF/test=0.47/0.51
+[Fold 40/45] none     | XGBoost  | thr=0.218 | F1=0.642 | AUC=0.822 | PR-AUC=0.722 | Brier=0.164 | FN=12 | pos-rate OOF/test=0.53/0.60
+[Fold 40/45] none     | RF       | thr=0.430 | F1=0.659 | AUC=0.839 | PR-AUC=0.719 | Brier=0.157 | FN=29 | pos-rate OOF/test=0.38/0.37
+[Fold 40/45] none     | SVM      | thr=0.289 | F1=0.673 | AUC=0.825 | PR-AUC=0.704 | Brier=0.163 | FN=15 | pos-rate OOF/test=0.48/0.52
+[Fold 40/45] none     | LR       | thr=0.312 | F1=0.661 | AUC=0.834 | PR-AUC=0.718 | Brier=0.157 | FN=17 | pos-rate OOF/test=0.43/0.51
+[Fold 40/45] smote    | LightGBM | thr=0.473 | F1=0.680 | AUC=0.822 | PR-AUC=0.707 | Brier=0.176 | FN=22 | pos-rate OOF/test=0.40/0.43
+[Fold 40/45] smote    | XGBoost  | thr=0.472 | F1=0.683 | AUC=0.824 | PR-AUC=0.712 | Brier=0.172 | FN=22 | pos-rate OOF/test=0.44/0.43
+[Fold 40/45] smote    | RF       | thr=0.509 | F1=0.681 | AUC=0.825 | PR-AUC=0.693 | Brier=0.170 | FN=26 | pos-rate OOF/test=0.40/0.38
+[Fold 40/45] smote    | SVM      | thr=0.355 | F1=0.672 | AUC=0.819 | PR-AUC=0.665 | Brier=0.175 | FN=12 | pos-rate OOF/test=0.52/0.55
+[Fold 40/45] smote    | LR       | thr=0.459 | F1=0.670 | AUC=0.834 | PR-AUC=0.725 | Brier=0.172 | FN=16 | pos-rate OOF/test=0.42/0.51
+[Fold 40/45] wgan_gp  | LightGBM | thr=0.217 | F1=0.643 | AUC=0.795 | PR-AUC=0.684 | Brier=0.181 | FN=18 | pos-rate OOF/test=0.52/0.52
+[Fold 40/45] wgan_gp  | XGBoost  | thr=0.267 | F1=0.655 | AUC=0.808 | PR-AUC=0.690 | Brier=0.176 | FN=17 | pos-rate OOF/test=0.51/0.52
+[Fold 40/45] wgan_gp  | RF       | thr=0.345 | F1=0.693 | AUC=0.834 | PR-AUC=0.697 | Brier=0.161 | FN=12 | pos-rate OOF/test=0.49/0.53
+[Fold 40/45] wgan_gp  | SVM      | thr=0.297 | F1=0.643 | AUC=0.821 | PR-AUC=0.684 | Brier=0.171 | FN=26 | pos-rate OOF/test=0.46/0.43
+[Fold 40/45] wgan_gp  | LR       | thr=0.390 | F1=0.679 | AUC=0.829 | PR-AUC=0.724 | Brier=0.169 | FN=14 | pos-rate OOF/test=0.47/0.52
+[Fold 40/45] done in 5.2 min
+[Fold 41/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.654, 0.651, 0.656, 0.664])
+[Fold 41/45] none     | LightGBM | thr=0.359 | F1=0.639 | AUC=0.803 | PR-AUC=0.658 | Brier=0.174 | FN=27 | pos-rate OOF/test=0.40/0.41
+[Fold 41/45] none     | XGBoost  | thr=0.334 | F1=0.640 | AUC=0.808 | PR-AUC=0.693 | Brier=0.175 | FN=25 | pos-rate OOF/test=0.44/0.43
+[Fold 41/45] none     | RF       | thr=0.460 | F1=0.624 | AUC=0.834 | PR-AUC=0.728 | Brier=0.156 | FN=36 | pos-rate OOF/test=0.34/0.32
+[Fold 41/45] none     | SVM      | thr=0.351 | F1=0.649 | AUC=0.801 | PR-AUC=0.696 | Brier=0.168 | FN=28 | pos-rate OOF/test=0.40/0.39
+[Fold 41/45] none     | LR       | thr=0.399 | F1=0.632 | AUC=0.832 | PR-AUC=0.703 | Brier=0.159 | FN=35 | pos-rate OOF/test=0.36/0.32
+[Fold 41/45] smote    | LightGBM | thr=0.427 | F1=0.677 | AUC=0.822 | PR-AUC=0.687 | Brier=0.168 | FN=21 | pos-rate OOF/test=0.43/0.44
+[Fold 41/45] smote    | XGBoost  | thr=0.516 | F1=0.704 | AUC=0.838 | PR-AUC=0.714 | Brier=0.165 | FN=19 | pos-rate OOF/test=0.41/0.43
+[Fold 41/45] smote    | RF       | thr=0.432 | F1=0.683 | AUC=0.841 | PR-AUC=0.749 | Brier=0.155 | FN=19 | pos-rate OOF/test=0.45/0.45
+[Fold 41/45] smote    | SVM      | thr=0.487 | F1=0.654 | AUC=0.804 | PR-AUC=0.705 | Brier=0.178 | FN=22 | pos-rate OOF/test=0.45/0.45
+[Fold 41/45] smote    | LR       | thr=0.446 | F1=0.697 | AUC=0.831 | PR-AUC=0.707 | Brier=0.164 | FN=21 | pos-rate OOF/test=0.46/0.41
+[Fold 41/45] wgan_gp  | LightGBM | thr=0.321 | F1=0.651 | AUC=0.816 | PR-AUC=0.660 | Brier=0.166 | FN=20 | pos-rate OOF/test=0.48/0.48
+[Fold 41/45] wgan_gp  | XGBoost  | thr=0.336 | F1=0.696 | AUC=0.841 | PR-AUC=0.710 | Brier=0.156 | FN=17 | pos-rate OOF/test=0.43/0.46
+[Fold 41/45] wgan_gp  | RF       | thr=0.438 | F1=0.670 | AUC=0.824 | PR-AUC=0.692 | Brier=0.161 | FN=27 | pos-rate OOF/test=0.37/0.38
+[Fold 41/45] wgan_gp  | SVM      | thr=0.282 | F1=0.664 | AUC=0.817 | PR-AUC=0.700 | Brier=0.165 | FN=16 | pos-rate OOF/test=0.48/0.51
+[Fold 41/45] wgan_gp  | LR       | thr=0.451 | F1=0.663 | AUC=0.828 | PR-AUC=0.704 | Brier=0.165 | FN=26 | pos-rate OOF/test=0.42/0.39
+[Fold 41/45] done in 5.4 min
+[Fold 42/45] WGAN-GP config -> lr0.0002_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.646, 0.675, 0.633, 0.661])
+[Fold 42/45] none     | LightGBM | thr=0.423 | F1=0.697 | AUC=0.836 | PR-AUC=0.711 | Brier=0.154 | FN=27 | pos-rate OOF/test=0.38/0.35
+[Fold 42/45] none     | XGBoost  | thr=0.421 | F1=0.707 | AUC=0.842 | PR-AUC=0.741 | Brier=0.151 | FN=24 | pos-rate OOF/test=0.37/0.37
+[Fold 42/45] none     | RF       | thr=0.360 | F1=0.694 | AUC=0.849 | PR-AUC=0.729 | Brier=0.150 | FN=22 | pos-rate OOF/test=0.45/0.41
+[Fold 42/45] none     | SVM      | thr=0.302 | F1=0.638 | AUC=0.818 | PR-AUC=0.709 | Brier=0.161 | FN=22 | pos-rate OOF/test=0.47/0.47
+[Fold 42/45] none     | LR       | thr=0.354 | F1=0.667 | AUC=0.830 | PR-AUC=0.741 | Brier=0.155 | FN=28 | pos-rate OOF/test=0.41/0.37
+[Fold 42/45] smote    | LightGBM | thr=0.580 | F1=0.689 | AUC=0.835 | PR-AUC=0.716 | Brier=0.159 | FN=28 | pos-rate OOF/test=0.36/0.34
+[Fold 42/45] smote    | XGBoost  | thr=0.630 | F1=0.678 | AUC=0.847 | PR-AUC=0.746 | Brier=0.157 | FN=31 | pos-rate OOF/test=0.31/0.32
+[Fold 42/45] smote    | RF       | thr=0.465 | F1=0.698 | AUC=0.844 | PR-AUC=0.733 | Brier=0.155 | FN=22 | pos-rate OOF/test=0.45/0.40
+[Fold 42/45] smote    | SVM      | thr=0.399 | F1=0.646 | AUC=0.818 | PR-AUC=0.707 | Brier=0.178 | FN=16 | pos-rate OOF/test=0.54/0.54
+[Fold 42/45] smote    | LR       | thr=0.510 | F1=0.670 | AUC=0.831 | PR-AUC=0.741 | Brier=0.165 | FN=28 | pos-rate OOF/test=0.40/0.36
+[Fold 42/45] wgan_gp  | LightGBM | thr=0.311 | F1=0.721 | AUC=0.841 | PR-AUC=0.707 | Brier=0.152 | FN=14 | pos-rate OOF/test=0.50/0.46
+[Fold 42/45] wgan_gp  | XGBoost  | thr=0.380 | F1=0.708 | AUC=0.838 | PR-AUC=0.720 | Brier=0.152 | FN=20 | pos-rate OOF/test=0.44/0.41
+[Fold 42/45] wgan_gp  | RF       | thr=0.386 | F1=0.705 | AUC=0.844 | PR-AUC=0.722 | Brier=0.152 | FN=21 | pos-rate OOF/test=0.43/0.41
+[Fold 42/45] wgan_gp  | SVM      | thr=0.207 | F1=0.678 | AUC=0.836 | PR-AUC=0.700 | Brier=0.157 | FN=11 | pos-rate OOF/test=0.60/0.55
+[Fold 42/45] wgan_gp  | LR       | thr=0.341 | F1=0.679 | AUC=0.833 | PR-AUC=0.730 | Brier=0.160 | FN=17 | pos-rate OOF/test=0.51/0.48
+[Fold 42/45] done in 5.2 min
+[Fold 43/45] WGAN-GP config -> lr0.0001_ep800_bs64 (pooled-OOF PR-AUC per candidate: [0.653, 0.648, 0.669, 0.674])
+[Fold 43/45] none     | LightGBM | thr=0.256 | F1=0.686 | AUC=0.854 | PR-AUC=0.706 | Brier=0.158 | FN=7 | pos-rate OOF/test=0.55/0.59
+[Fold 43/45] none     | XGBoost  | thr=0.298 | F1=0.710 | AUC=0.838 | PR-AUC=0.677 | Brier=0.160 | FN=14 | pos-rate OOF/test=0.46/0.48
+[Fold 43/45] none     | RF       | thr=0.248 | F1=0.678 | AUC=0.840 | PR-AUC=0.700 | Brier=0.157 | FN=7 | pos-rate OOF/test=0.56/0.61
+[Fold 43/45] none     | SVM      | thr=0.376 | F1=0.663 | AUC=0.832 | PR-AUC=0.710 | Brier=0.158 | FN=27 | pos-rate OOF/test=0.38/0.39
+[Fold 43/45] none     | LR       | thr=0.321 | F1=0.667 | AUC=0.826 | PR-AUC=0.735 | Brier=0.157 | FN=21 | pos-rate OOF/test=0.44/0.46
+[Fold 43/45] smote    | LightGBM | thr=0.374 | F1=0.675 | AUC=0.845 | PR-AUC=0.688 | Brier=0.164 | FN=10 | pos-rate OOF/test=0.49/0.57
+[Fold 43/45] smote    | XGBoost  | thr=0.262 | F1=0.713 | AUC=0.830 | PR-AUC=0.665 | Brier=0.167 | FN=3 | pos-rate OOF/test=0.56/0.60
+[Fold 43/45] smote    | RF       | thr=0.402 | F1=0.712 | AUC=0.838 | PR-AUC=0.672 | Brier=0.164 | FN=6 | pos-rate OOF/test=0.48/0.57
+[Fold 43/45] smote    | SVM      | thr=0.371 | F1=0.664 | AUC=0.834 | PR-AUC=0.722 | Brier=0.175 | FN=7 | pos-rate OOF/test=0.56/0.62
+[Fold 43/45] smote    | LR       | thr=0.500 | F1=0.650 | AUC=0.825 | PR-AUC=0.739 | Brier=0.171 | FN=26 | pos-rate OOF/test=0.40/0.42
+[Fold 43/45] wgan_gp  | LightGBM | thr=0.258 | F1=0.694 | AUC=0.828 | PR-AUC=0.666 | Brier=0.174 | FN=13 | pos-rate OOF/test=0.44/0.52
+[Fold 43/45] wgan_gp  | XGBoost  | thr=0.368 | F1=0.718 | AUC=0.838 | PR-AUC=0.680 | Brier=0.161 | FN=15 | pos-rate OOF/test=0.43/0.46
+[Fold 43/45] wgan_gp  | RF       | thr=0.404 | F1=0.716 | AUC=0.833 | PR-AUC=0.675 | Brier=0.160 | FN=17 | pos-rate OOF/test=0.40/0.45
+[Fold 43/45] wgan_gp  | SVM      | thr=0.300 | F1=0.685 | AUC=0.841 | PR-AUC=0.707 | Brier=0.160 | FN=17 | pos-rate OOF/test=0.45/0.48
+[Fold 43/45] wgan_gp  | LR       | thr=0.461 | F1=0.667 | AUC=0.821 | PR-AUC=0.724 | Brier=0.167 | FN=25 | pos-rate OOF/test=0.42/0.41
+[Fold 43/45] done in 5.5 min
+[Fold 44/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.67, 0.655, 0.663, 0.654])
+[Fold 44/45] none     | LightGBM | thr=0.299 | F1=0.673 | AUC=0.817 | PR-AUC=0.673 | Brier=0.165 | FN=20 | pos-rate OOF/test=0.47/0.45
+[Fold 44/45] none     | XGBoost  | thr=0.287 | F1=0.667 | AUC=0.811 | PR-AUC=0.665 | Brier=0.169 | FN=18 | pos-rate OOF/test=0.49/0.48
+[Fold 44/45] none     | RF       | thr=0.320 | F1=0.657 | AUC=0.824 | PR-AUC=0.678 | Brier=0.162 | FN=20 | pos-rate OOF/test=0.49/0.47
+[Fold 44/45] none     | SVM      | thr=0.359 | F1=0.649 | AUC=0.819 | PR-AUC=0.709 | Brier=0.165 | FN=26 | pos-rate OOF/test=0.40/0.41
+[Fold 44/45] none     | LR       | thr=0.300 | F1=0.670 | AUC=0.826 | PR-AUC=0.662 | Brier=0.166 | FN=19 | pos-rate OOF/test=0.47/0.47
+[Fold 44/45] smote    | LightGBM | thr=0.384 | F1=0.664 | AUC=0.824 | PR-AUC=0.695 | Brier=0.171 | FN=19 | pos-rate OOF/test=0.48/0.48
+[Fold 44/45] smote    | XGBoost  | thr=0.306 | F1=0.643 | AUC=0.808 | PR-AUC=0.664 | Brier=0.181 | FN=16 | pos-rate OOF/test=0.55/0.54
+[Fold 44/45] smote    | RF       | thr=0.391 | F1=0.664 | AUC=0.818 | PR-AUC=0.677 | Brier=0.171 | FN=15 | pos-rate OOF/test=0.50/0.52
+[Fold 44/45] smote    | SVM      | thr=0.377 | F1=0.670 | AUC=0.813 | PR-AUC=0.694 | Brier=0.172 | FN=17 | pos-rate OOF/test=0.49/0.49
+[Fold 44/45] smote    | LR       | thr=0.481 | F1=0.646 | AUC=0.823 | PR-AUC=0.657 | Brier=0.176 | FN=26 | pos-rate OOF/test=0.42/0.41
+[Fold 44/45] wgan_gp  | LightGBM | thr=0.334 | F1=0.647 | AUC=0.813 | PR-AUC=0.665 | Brier=0.168 | FN=22 | pos-rate OOF/test=0.48/0.46
+[Fold 44/45] wgan_gp  | XGBoost  | thr=0.289 | F1=0.660 | AUC=0.810 | PR-AUC=0.663 | Brier=0.170 | FN=19 | pos-rate OOF/test=0.49/0.48
+[Fold 44/45] wgan_gp  | RF       | thr=0.331 | F1=0.664 | AUC=0.818 | PR-AUC=0.658 | Brier=0.164 | FN=19 | pos-rate OOF/test=0.49/0.48
+[Fold 44/45] wgan_gp  | SVM      | thr=0.270 | F1=0.660 | AUC=0.824 | PR-AUC=0.710 | Brier=0.166 | FN=21 | pos-rate OOF/test=0.47/0.46
+[Fold 44/45] wgan_gp  | LR       | thr=0.417 | F1=0.663 | AUC=0.827 | PR-AUC=0.664 | Brier=0.173 | FN=22 | pos-rate OOF/test=0.44/0.44
+[Fold 44/45] done in 5.4 min
+[Fold 45/45] WGAN-GP config -> lr0.0001_ep500_bs32 (pooled-OOF PR-AUC per candidate: [0.65, 0.647, 0.637, 0.628])
+[Fold 45/45] none     | LightGBM | thr=0.275 | F1=0.683 | AUC=0.829 | PR-AUC=0.750 | Brier=0.158 | FN=18 | pos-rate OOF/test=0.50/0.46
+[Fold 45/45] none     | XGBoost  | thr=0.294 | F1=0.683 | AUC=0.836 | PR-AUC=0.730 | Brier=0.158 | FN=20 | pos-rate OOF/test=0.46/0.44
+[Fold 45/45] none     | RF       | thr=0.312 | F1=0.663 | AUC=0.827 | PR-AUC=0.739 | Brier=0.156 | FN=21 | pos-rate OOF/test=0.50/0.45
+[Fold 45/45] none     | SVM      | thr=0.261 | F1=0.670 | AUC=0.824 | PR-AUC=0.731 | Brier=0.157 | FN=15 | pos-rate OOF/test=0.52/0.52
+[Fold 45/45] none     | LR       | thr=0.384 | F1=0.670 | AUC=0.831 | PR-AUC=0.726 | Brier=0.156 | FN=28 | pos-rate OOF/test=0.37/0.36
+[Fold 45/45] smote    | LightGBM | thr=0.455 | F1=0.691 | AUC=0.830 | PR-AUC=0.719 | Brier=0.159 | FN=23 | pos-rate OOF/test=0.45/0.40
+[Fold 45/45] smote    | XGBoost  | thr=0.448 | F1=0.691 | AUC=0.840 | PR-AUC=0.734 | Brier=0.157 | FN=22 | pos-rate OOF/test=0.42/0.41
+[Fold 45/45] smote    | RF       | thr=0.470 | F1=0.695 | AUC=0.840 | PR-AUC=0.736 | Brier=0.155 | FN=23 | pos-rate OOF/test=0.42/0.39
+[Fold 45/45] smote    | SVM      | thr=0.415 | F1=0.654 | AUC=0.818 | PR-AUC=0.720 | Brier=0.171 | FN=18 | pos-rate OOF/test=0.52/0.50
+[Fold 45/45] smote    | LR       | thr=0.539 | F1=0.667 | AUC=0.832 | PR-AUC=0.727 | Brier=0.162 | FN=29 | pos-rate OOF/test=0.36/0.36
+[Fold 45/45] wgan_gp  | LightGBM | thr=0.323 | F1=0.696 | AUC=0.832 | PR-AUC=0.737 | Brier=0.154 | FN=17 | pos-rate OOF/test=0.49/0.46
+[Fold 45/45] wgan_gp  | XGBoost  | thr=0.239 | F1=0.702 | AUC=0.847 | PR-AUC=0.741 | Brier=0.152 | FN=17 | pos-rate OOF/test=0.50/0.45
+[Fold 45/45] wgan_gp  | RF       | thr=0.320 | F1=0.657 | AUC=0.827 | PR-AUC=0.741 | Brier=0.157 | FN=20 | pos-rate OOF/test=0.50/0.47
+[Fold 45/45] wgan_gp  | SVM      | thr=0.248 | F1=0.654 | AUC=0.815 | PR-AUC=0.701 | Brier=0.163 | FN=21 | pos-rate OOF/test=0.49/0.46
+[Fold 45/45] wgan_gp  | LR       | thr=0.411 | F1=0.667 | AUC=0.827 | PR-AUC=0.708 | Brier=0.168 | FN=22 | pos-rate OOF/test=0.41/0.44
+[Fold 45/45] done in 5.3 min
+[Pima Indians Diabetes] WGAN-GP per-fold config selection counts: {'lr0.0001_ep500_bs32': 17, 'lr0.0001_ep800_bs64': 12, 'lr0.0002_ep500_bs32': 10, 'lr0.0002_ep800_bs64': 6}
+[WGAN-GP QC] Averaged over 45 per-fold generators: 0/8 feature(s) with >5% synthetic values outside the real min/max range; 8/8 with mean KS stat > 0.30.
+
+===========================================================================
+BENCHMARK SUMMARY: PIMA INDIANS DIABETES (mean +/- std over 45 outer folds)
+===========================================================================
+augmentation    model  F1_mean   F1_std  Recall_mean  Recall_std  AUC_mean  AUC_std  PR_AUC_mean  PR_AUC_std  Brier_mean  Brier_std   FN_mean  F1_median  Collapsed_folds
+       smote       RF 0.681819 0.020908     0.797706    0.065547  0.828054 0.017081     0.692317    0.037402    0.164229   0.008416 18.066667   0.683168                0
+     wgan_gp       RF 0.675999 0.025932     0.774962    0.074930  0.828030 0.016049     0.693050    0.037064    0.160780   0.007815 20.088889   0.676617                0
+     wgan_gp      SVM 0.672400 0.024037     0.796282    0.069443  0.827425 0.017394     0.697507    0.031121    0.164483   0.010967 18.200000   0.675799                0
+        none       RF 0.670366 0.026733     0.772534    0.074140  0.830474 0.015306     0.703870    0.029440    0.158930   0.006563 20.311111   0.669856                0
+       smote       LR 0.670301 0.024108     0.764874    0.060963  0.829784 0.015522     0.715375    0.031340    0.169808   0.009726 21.000000   0.669903                0
+        none LightGBM 0.669298 0.027146     0.774049    0.070652  0.819987 0.017923     0.683754    0.032398    0.167083   0.009649 20.177778   0.666667                0
+        none       LR 0.669093 0.025060     0.759140    0.061135  0.830702 0.015681     0.716426    0.030370    0.157922   0.006917 21.511111   0.669856                0
+     wgan_gp  XGBoost 0.668796 0.028661     0.774321    0.080815  0.821202 0.019736     0.684765    0.034143    0.168959   0.011010 20.155556   0.669856                0
+     wgan_gp LightGBM 0.668155 0.028154     0.772840    0.069618  0.818800 0.018047     0.679610    0.034062    0.170493   0.013419 20.288889   0.666667                0
+     wgan_gp       LR 0.667316 0.019941     0.772354    0.068394  0.826512 0.016506     0.711077    0.033895    0.167168   0.011108 20.333333   0.666667                0
+        none  XGBoost 0.666985 0.026285     0.777797    0.072708  0.822454 0.016188     0.695524    0.031947    0.166055   0.008806 19.844444   0.663594                0
+       smote LightGBM 0.664699 0.026771     0.789455    0.066580  0.817335 0.019480     0.683153    0.031658    0.176479   0.016778 18.800000   0.666667                0
+       smote  XGBoost 0.664272 0.026841     0.775325    0.080858  0.819302 0.016505     0.686854    0.031381    0.174891   0.011747 20.066667   0.663462                0
+       smote      SVM 0.660196 0.022870     0.816904    0.058668  0.819518 0.017069     0.701612    0.030076    0.174762   0.010116 16.355556   0.658228                0
+        none      SVM 0.659831 0.025991     0.773805    0.081397  0.825109 0.018023     0.709702    0.025556    0.160995   0.007338 20.200000   0.662921                0
+
+[OK] Saved '.\runs\run_20261215_162000\pima_nested_cv_detailed_results.csv' and '.\runs\run_20261215_162000\pima_nested_cv_summary.csv'
+[OK] Saved '.\runs\run_20261215_162000\pima_nested_cv_f1_boxplot.png'
+
+[Pima Indians Diabetes] Generating illustrative plots for the best-performing combo: RF + smote (single held-out split, not used for scoring above)...
+[OK] Saved '.\runs\run_20261215_162000\pima_feature_importance.png'
+[OK] Saved '.\runs\run_20261215_162000\pima_confusion_matrix.png'
+
+--- Clinical Metrics for RF on Pima Indians Diabetes (illustrative single split) ---
+Sensitivity / Recall (True Positive Rate): 85.19%
+Specificity (True Negative Rate): 68.00%
+Missed Patient Cases (False Negatives): 8
+[OK] Saved '.\runs\run_20261215_162000\pima_calibration_curve.png' (Brier score=0.1738)
+
+[OK] Pima Indians Diabetes: evaluation successfully finalized. Elapsed: 242.1 min (finished 2026-12-15 20:22:04)
+
+###########################################################################
+# ALL DATASETS COMPLETE -- BEST COMBO PER DATASET
+###########################################################################
+Pima Indians Diabetes          -> RF                 + smote    | F1=0.682 | AUC=0.828
+
+[OK] Evaluation successfully finalized for all datasets. Data points are ready.
+[INFO] Run finished: 2026-12-15 20:22:04 | Total elapsed: 242.1 min (4:02:03)
+[OK] Saved run manifest to '.\runs\run_20261215_162000\run_config.md'

@@ -1,0 +1,21 @@
+{
+  "ratios": [
+    5.0,
+    10.0
+  ],
+  "seed": 42,
+  "deterministic": true,
+  "data_md5": "f8183aa843a1f37607d7bc1131626f1b",
+  "versions": {
+    "python": "3.11.17",
+    "torch": "2.14.1+cpu",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.6.0",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "device": "cpu"
+}

@@ -1,0 +1,2 @@
+# Keep every file byte for byte, so that the MD5 checksums of the data stay valid
+* -text

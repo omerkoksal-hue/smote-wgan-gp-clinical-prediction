@@ -1,0 +1,5 @@
+wgan_config,n_folds_selected
+lr0.0002_ep800_bs64,18
+lr0.0001_ep500_bs32,14
+lr0.0001_ep800_bs64,7
+lr0.0002_ep500_bs32,6

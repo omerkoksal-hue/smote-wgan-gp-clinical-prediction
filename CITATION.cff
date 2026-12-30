@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this software and the related paper."
+type: software
+title: "SMOTE and WGAN-GP in clinical prediction: code and results of a leakage-controlled benchmark"
+authors:
+  - family-names: Koksal
+    given-names: Omer
+    affiliation: University of Doha for Science and Technology
+    orcid: "https://orcid.org/0000-0003-1372-7033"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/omerkoksal-hue/smote-wgan-gp-clinical-prediction"

@@ -1,0 +1,25 @@
+{
+  "plan": [
+    "heart:5",
+    "breast_cancer:5",
+    "breast_cancer:10"
+  ],
+  "seed": 42,
+  "deterministic": true,
+  "data_md5": {
+    "heart": "afefce4949f4e76b3345b1cdd526418b",
+    "breast_cancer": "4b6fc39aaf49d112320514b3d14ac3fa"
+  },
+  "versions": {
+    "python": "3.11.17",
+    "torch": "2.14.1+cpu",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.6.0",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "device": "cpu"
+}
