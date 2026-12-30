@@ -82,6 +82,8 @@ The `heart.csv` file distributed on Kaggle is not used: its outcome is reversed 
 
 ## Citation
 
+This release (v1.0.0) is archived at Zenodo: https://doi.org/10.5281/zenodo.25807022
+
 See [`CITATION.cff`](CITATION.cff). GitHub shows it under "Cite this repository".
 
 ## License

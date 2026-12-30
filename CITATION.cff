@@ -8,5 +8,6 @@ authors:
     affiliation: University of Doha for Science and Technology
     orcid: "https://orcid.org/0000-0003-1372-7033"
 version: 1.0.0
+doi: 10.5281/zenodo.25807022
 license: MIT
 repository-code: "https://github.com/omerkoksal-hue/smote-wgan-gp-clinical-prediction"
